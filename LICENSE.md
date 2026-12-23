@@ -1,11 +1,11 @@
 # Remora licensing
 
-Copyright © 2026 Remora contributors. These terms apply to original contributions and the corresponding files in the downloadable bundles.
+Copyright © 2026 [jonn26](https://github.com/jonn26) and Remora contributors. These terms apply to original contributions and the corresponding files in the downloadable bundles.
 
-* [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0.txt) covers hardware and mechanical designs including schematics, layouts, original component definitions, bill of materials, drawings and printable models. Source location is the hardware and mechanical directories of this repository. Keep the applicable notices, mark changes to redistributed modified source with their dates and descriptions, and make applicable notices accessible to recipients of products.
+* [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0.txt) covers hardware and mechanical designs including Gerber and drill archives, schematics, layouts, original component definitions, bill of materials, drawings and printable models. Source location is the hardware and mechanical directories of this repository. Keep the applicable notices, mark changes to redistributed modified source with their dates and descriptions, and make applicable notices accessible to recipients of products.
 * [MIT](LICENSES/MIT.txt) covers original software, firmware, simulation code and netlists, scripts, website code and tests.
-* [CC BY 4.0](LICENSES/CC-BY-4.0.txt) covers original text, documentation, articles, renders, diagrams and plots. Credit Remora contributors, identify changes and include the source and license links.
-* [CC0 1.0](LICENSES/CC0-1.0.txt) applies to original numerical research datasets under datasets and the simulation coupling table. Citation is appreciated.
+* [CC BY 4.0](LICENSES/CC-BY-4.0.txt) covers original text, documentation, articles, renders, diagrams and plots. Credit jonn26 and Remora contributors, identify changes and include the source and license links.
+* [CC0 1.0](LICENSES/CC0-1.0.txt) applies to original numerical research datasets under datasets, routine numeric bench readings, the two warning-study CSVs and the simulation coupling table. Citation is appreciated.
 
 ## Third-party material
 

@@ -26,4 +26,4 @@ A5 AUX, Load and Charge share an upper disk layout. Fit only one configuration a
 
 Verify header orientation and the 29 mm board spacing without power. The two controller domains must remain separate. Inspect the battery connector polarity, guard clearance and lead routing. These drawings cover nominal geometry. Cable slack, solder tails and printed tolerances still need physical verification.
 
-[Open the 3D assembly](files/Explore.html) · [Review the outstanding tests](roadmap.html)
+[Open the 3D assembly · @@size@@](files/Explore.html) · [Review the outstanding tests](roadmap.html)

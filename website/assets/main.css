@@ -157,3 +157,14 @@ nav a{padding:10px 0}nav a[aria-current]:after{display:none}.actions{gap:18px;fo
 @media(max-width:490px){.top{gap:6px}.top .brand{width:clamp(112px,37vw,160px)}.repo{font-size:13px;gap:3px;padding:5px 7px}.top .icon{width:34px;flex-shrink:0}.top .menu{margin-right:-5px}}
 @media(max-width:390px){.views span{min-width:0}.views a{padding:0 8px}.actions{gap:14px;font-size:14px}.actions .cta{padding:12px}.views{gap:4px}.views svg{display:none}.strip a:last-child{display:none}}
 .local{background:#fee0bf;text-align:center;padding:10px;color:var(--ink);font-size:15px;font-weight:bold}
+.board a.enlarge{display:block;position:relative;margin:0 0 20px;cursor:zoom-in}
+.board .enlarge img{height:clamp(255px,28vw,350px);margin:0;padding:16px}
+.enlarge span{position:absolute;bottom:9px;right:9px;padding:4px 10px;border-radius:20px;background:var(--paper,#fff);color:var(--ink);font-size:14px}
+.enlarge:hover span,.enlarge:focus-visible span{background:var(--ink);color:white}
+dialog.zoom{width:fit-content;max-width:96vw;max-height:96vh;padding:12px}
+.zoom img{display:block;max-height:78vh;max-width:90vw;object-fit:contain}
+.zoom form{justify-content:space-between;align-items:center;margin:0 0 8px;gap:18px}
+.prose figure img[src$="tank.svg"]{width:100%;margin-bottom:10px}
+.prose figcaption{font-size:15px;color:var(--dim)}
+@media(max-width:490px){.views a{padding:0 8px;margin-left:1px;white-space:nowrap}.views svg{display:none}.views{gap:4px}}
+@media(max-width:355px){.views span{font-size:9px;letter-spacing:0}.views a{font-size:11px}.views button{width:30px;height:30px}}

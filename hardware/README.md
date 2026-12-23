@@ -1,5 +1,7 @@
 # Prototype design set
 
+[Gerbers, drills and fabrication settings for v0.1](https://github.com/jonn26/remora/releases/tag/v0.1)
+
 Open each board's project in KiCad 9. The projects include project-relative library tables, symbol and footprint definitions, and the local 3D models used by the layouts. Some optional stock package previews use external KiCad 3D paths. A missing 3D model does not change copper. Refer to the schematic and actual-size fit PDF for each board.
 
 | Directory | Revision | Role |

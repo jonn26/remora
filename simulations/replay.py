@@ -11,6 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "simulations/link"))
 from link import ring
+from tuning import sweep
 
 
 def check(label, actual, expected, atol):
@@ -63,6 +64,17 @@ def replay():
                     0.000051,
                 )
             print("Storage OK", row[0])
+    with (ROOT / "datasets/REM-SIM-003.csv").open() as f:
+        rows = csv.reader(f)
+        next(rows)
+        for expected, actual in zip(rows, sweep(), strict=True):
+            if expected[:4] != list(map(str, actual[:4])):
+                raise ValueError("Tuning sweep parameters changed")
+            for field, value, ref in zip(
+                ("peak_Hz", "BW_Hz", "Q"), actual[4:], expected[4:], strict=True
+            ):
+                check(f"{expected[:4]} {field}", value, ref, 0.005)
+        print("Tuning sweep OK")
 
 
 if __name__ == "__main__":

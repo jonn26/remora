@@ -22,7 +22,7 @@ search.onkeydown = e => {
   if (e.key === 'Escape') { e.preventDefault(); $('dialog').close(); }
   if (e.key === 'Enter') {e.preventDefault(); $('#hits a')?.click();} };
 document.addEventListener('keydown', e => {
-  if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !e.target.matches('input,textarea')) {
+  if (e.key === '/' && !document.querySelector('dialog[open]') && !e.ctrlKey && !e.metaKey && !e.altKey && !e.target.matches('input,textarea')) {
     e.preventDefault(); $('.find').click();
   }
 });
@@ -45,3 +45,21 @@ document.querySelectorAll('.legend button').forEach(b => b.onclick = () => {
   plot.style.display = on ? 'none' : '';
   b.setAttribute('aria-pressed',String(!on));
 });
+
+// Follow the PNG link directly if the browser cannot open a dialog.
+if (document.querySelector('.enlarge') && typeof HTMLDialogElement !== 'undefined') {
+  const zoom = document.createElement('dialog');
+  zoom.className = 'zoom';
+  zoom.setAttribute('aria-label','Board preview');
+  zoom.innerHTML = '<form method="dialog"><a>Full resolution ↗</a><button autofocus>Close</button></form><img>';
+  document.body.append(zoom);
+  document.querySelectorAll('.enlarge').forEach(link => link.onclick = event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const img = zoom.querySelector('img');
+    img.src = zoom.querySelector('a').href = link.href;
+    img.alt = link.querySelector('img').alt;
+    zoom.showModal();
+  });
+  zoom.onclick = event => { if (event.target === zoom) zoom.close(); };
+}

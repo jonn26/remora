@@ -9,3 +9,5 @@ mechanical/Explore.html binary
 *.kicad_mod -text
 *.kicad_sym -text
 *.wrl -text
+
+simulations/warning/model.py text eol=lf

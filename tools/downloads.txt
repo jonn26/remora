@@ -229,6 +229,12 @@ simulations/link/inputs/start_47k_1.cir
 simulations/link/link.py
 simulations/link/st.py
 simulations/replay.py
+simulations/tuning.py
+simulations/warning/README.md
+simulations/warning/forecast.py
+simulations/warning/forecasts.csv
+simulations/warning/model.py
+simulations/warning/stations.csv
 website/assets/A5.png
 website/assets/Assembly.png
 website/assets/Charged_station.png
@@ -240,3 +246,4 @@ website/assets/coil.svg
 website/assets/main.css
 website/assets/main.js
 website/assets/pilot-echo.svg
+website/assets/tank.svg

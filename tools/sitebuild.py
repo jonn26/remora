@@ -15,6 +15,7 @@ from html import escape as e
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
+from labnotes import public_record
 from plots import plot, results, table
 from revision import allowed
 
@@ -76,6 +77,12 @@ def records():
             raise ValueError("Evidence category mismatch")
         if r.get("draft") or r["id"] != f.stem:
             raise ValueError("Private or mismatched study in reviewed records")
+    reviewed = {r["id"] for r in studies}
+    for f in sorted((ROOT / "bench").glob("REM-LAB-*.json")):
+        if f.is_symlink():
+            raise ValueError("Unexpected bench symlink")
+        if f.stem not in reviewed:
+            studies.append(public_record(f.stem, read(f)))
     return meta, studies
 
 
@@ -124,11 +131,17 @@ def notebook(rows):
     return s
 
 
+def viewer_size():
+    return f"{(ROOT / 'mechanical/Explore.html').stat().st_size / 1e6:.1f} MB"
+
+
 def hardware():
-    s = '<div class="download"><a href="files/Explore.html">Open 3D model ↗</a><a href="files/hardware.zip">All KiCad projects ↓</a><a href="files/Assembly.csv">Station BOM ↓</a><a href="files/mechanical.zip">Print files ↓</a><a href="files/control.zip">Controller tests ↓</a></div><div class="boardgrid">'
+    s = '<div class="download"><a href="files/Explore.html">3D model · @@size@@ ↗</a><a href="files/hardware.zip">All KiCad projects ↓</a><a href="https://github.com/jonn26/remora/releases/tag/v0.1">Gerbers &amp; drills · v0.1 ↗</a><a href="files/Assembly.csv">Station BOM ↓</a><a href="files/mechanical.zip">Print files ↓</a><a href="files/control.zip">Controller tests ↓</a></div><div class="boardgrid">'.replace(
+        "@@size@@", viewer_size()
+    )
     for folder, code, name, body in BOARDS:
         s += (
-            f'<section class="board"><img src="files/{folder}.png" alt="{e(code)} circuit board"><div class="eyebrow">{e(code)}</div><h2>{name}</h2><p>{body}</p>'
+            f'<section class="board"><a class="enlarge" href="files/{folder}.png" aria-label="Enlarge {e(code)} board"><img src="files/{folder}.png" alt="{e(code)} circuit board"><span>Enlarge ↗</span></a><div class="eyebrow">{e(code)}</div><h2>{name}</h2><p>{body}</p>'
             f'<a href="files/{folder}.pdf">Schematic</a><a href="files/{folder}-fit.pdf">1:1 fit</a><a href="files/{folder}.zip">KiCad source ↓</a></section>'
         )
     return (
@@ -178,7 +191,9 @@ def bundle(dest, items, approved):
 def exports(out, studies):
     approved = allowed() | {"LICENSE.md"}
     for r in studies:
-        if not r.get("draft"):
+        if r.get("automatic"):
+            approved.add(f"bench/{r['id']}.json")
+        elif not r.get("draft"):
             approved.update(
                 f"experiments/{r['id']}.{suffix}" for suffix in ("json", "qmd")
             )
@@ -237,7 +252,14 @@ def exports(out, studies):
                 writer = csv.writer(file)
                 writer.writerow(["quantity", "last_value", "unit"])
                 writer.writerows(r["metrics"])
-    bundle(d / "research.zip", ["simulations", "datasets", "experiments"], approved)
+    bundle(
+        d / "research.zip",
+        ["simulations", "datasets", "experiments", "bench"],
+        approved,
+    )
+    bundle(d / "warning.zip", ["simulations/warning"], approved)
+    for name in ("forecasts.csv", "stations.csv"):
+        shutil.copyfile(ROOT / "simulations/warning" / name, d / name)
     bundle(d / "control.zip", ["firmware"], approved)
     bundle(d / "hardware.zip", ["hardware"], approved)
     bundle(d / "mechanical.zip", ["mechanical"], approved)
@@ -264,6 +286,11 @@ def generate(work, extra):
         reverse=True,
     )
     search = []
+    images = {
+        r.get("id", r.get("slug")): r.get("image", "Detail.png")
+        for r in studies + articles
+    }
+    images.update(hardware="Assembly.png", theory="Detail.png", build="P1_mount.png")
 
     def page(slug, title, section, kicker, lead, body, wide=False):
         if not re.fullmatch("[a-zA-Z0-9-]+", slug) or (work / (slug + ".qmd")).exists():
@@ -290,6 +317,9 @@ def generate(work, extra):
             {
                 "title": title,
                 "url": slug + ".html",
+                "description": lead
+                or "Explore an open 6.78 MHz receiver, download its circuit designs and follow the simulations and bench notebook.",
+                "image": images.get(slug, "Charged_station.png"),
                 "text": f"{title} {slug} {section} {text}".lower(),
             }
         )
@@ -302,9 +332,10 @@ def generate(work, extra):
         )
     replacements = {
         "stage": e(meta["stage"]),
+        "size": viewer_size(),
         "status": e(meta["status"]),
         "latest": "".join(map(post, rows[:3])),
-        "mini": plot("REM-SIM-001", True),
+        "mini": plot("REM-SIM-003", True),
         "article": articles[0]["slug"],
         "heading": e(articles[0]["title"]),
         "teaser": e(articles[0]["summary"]),
@@ -357,7 +388,10 @@ def generate(work, extra):
             + ". The first goal is to measure the receiver without letting the measurement dominate it.",
         ),
     ]:
-        page(name, title, name, heading, lead, (WEB / (name + ".qmd")).read_text())
+        content = (WEB / (name + ".qmd")).read_text().replace("@@size@@", viewer_size())
+        if name == "theory":
+            content = content.replace("@@tuning@@", raw(plot("REM-SIM-003")))
+        page(name, title, name, heading, lead, content)
     page(
         "journal",
         "Journal",
@@ -415,6 +449,10 @@ def generate(work, extra):
                 body += raw(
                     '<p class="notice">Private draft. Check calibration, context and uncertainty before promotion.</p>'
                 )
+            elif r.get("automatic"):
+                body += raw(
+                    '<p class="notice">Automatic snapshot of the last recorded values. Calibration, uncertainty and interpretation are pending review. An outcome describes the run, not the quality of its readings.</p>'
+                )
             else:
                 body += (ROOT / "experiments" / (sid + ".qmd")).read_text()
         page(
@@ -450,9 +488,29 @@ def build(extra=None, public_url=None):
         subprocess.run([quarto, "render"], cwd=work, check=True)
         out = work / "_site"
         (out / "search.json").unlink(missing_ok=True)
-        for f in out.glob("*.html"):
-            if not f.read_text().lower().startswith("<!doctype"):
-                f.write_text("<!doctype html>\n" + f.read_text())
+        base = (public_url or "https://jonn26.github.io/remora/").rstrip("/") + "/"
+        for entry in search:
+            f = out / entry["url"]
+            html = f.read_text()
+            if not html.lower().startswith("<!doctype"):
+                html = "<!doctype html>\n" + html
+            description, image = (
+                e(entry.pop("description")),
+                e(base + "assets/" + entry.pop("image")),
+            )
+            url = base + ("" if entry["url"] == "index.html" else entry["url"])
+            tags = [
+                f'<meta name="description" content="{description}">',
+                f'<meta property="og:title" content="{e(entry["title"])} · Remora">',
+                f'<meta property="og:description" content="{description}">',
+                f'<meta property="og:image" content="{image}">',
+                f'<meta property="og:url" content="{url}">',
+                '<meta property="og:site_name" content="Remora">',
+                '<meta property="og:type" content="website">',
+                '<meta name="twitter:card" content="summary_large_image">',
+                f'<meta name="twitter:image" content="{image}">',
+            ]
+            f.write_text(html.replace("</head>", "\n".join(tags) + "\n</head>", 1))
         (out / "assets").mkdir(exist_ok=True)
         for src in sorted(allowed()):
             if src.startswith("website/assets/"):

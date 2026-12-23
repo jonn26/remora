@@ -1,4 +1,4 @@
-Original contributions are credited to **Remora contributors**. You can build, adapt and sell hardware made from these designs. Each category has its own terms.
+Original contributions are credited to [jonn26](https://github.com/jonn26) and Remora contributors. You can build, adapt and sell hardware made from these designs. Each category has its own terms.
 
 ## Hardware and mechanical design
 
@@ -10,7 +10,7 @@ The [MIT license](files/MIT.txt) covers the original firmware, scripts, netlists
 
 ## Writing and data
 
-The journal, drawings used as illustrations, original renders, articles and plots use [CC BY 4.0](files/CC-BY-4.0.txt). Credit Remora contributors, link the license and source and identify your changes. Original numerical research datasets are dedicated under [CC0 1.0](files/CC0-1.0.txt).
+The journal, drawings used as illustrations, original renders, articles and plots use [CC BY 4.0](files/CC-BY-4.0.txt). Credit jonn26 and Remora contributors, link the license and source and identify your changes. Original numerical research datasets are dedicated under [CC0 1.0](files/CC0-1.0.txt).
 
 ## Third-party notices
 

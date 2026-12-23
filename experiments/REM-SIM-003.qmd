@@ -1,0 +1,21 @@
+## Two different problems
+
+The [parts list](files/Assembly.csv) specifies 6.8 pF for C5 and leaves C8 and C9 empty. In the middle parasitic scenario, the small-signal Passive peak sits **116 kHz above target**. Its half-power bandwidth is 25.8 kHz. Even over the wider 0–50 V model sweep, the Frozen peak moves only 18.3 kHz, and it moves **up**.
+
+The two settings answer different questions. Passive connects the detector. Frozen holds the bias externally so we can isolate what the tuning branch can do. The plot starts each Frozen curve at its own zero-bias peak. The table gives absolute frequencies in kHz. A dash means that C8 is absent. C9 stays empty.
+
+@@table@@
+
+## What changes when we move the capacitance?
+
+Adding 6.8 pF across the bank at C8 brings the centre close to target while leaving the 0–10 V swing at 6.8 kHz. C5 sits in series with the tuning pair. Increasing it lets a change in junction capacitance have a larger effect on the tank.
+
+With **15.6 pF at C5** and no added trim, the Frozen peak crosses 6.78 MHz between the 7 and 10 V model points. That makes this a useful comparison for a future test. Stray capacitance, actual coil loss and detector startup could all change the answer. We have kept the published hardware population unchanged.
+
+## How to reproduce it
+
+Run `python3 -B simulations/tuning.py` from the extracted research archive. The script prints all 52 points as CSV. The N1-B topology model uses the middle relay and wiring assumptions, 4 pF of installed capacitance and no measurement loop. For each operating point, ngspice scans 5.2–7.7 MHz at 100 Hz spacing. We take the largest magnitude at HOT and interpolate the two half-power crossings to estimate bandwidth.
+
+This linearised sweep cannot show how much bias the detector will develop under drive, whether the receiver will track a changing field, or what power reaches a load. All voltages here are simulation inputs. Physical operating limits remain unverified.
+
+[See the tuning circuit](theory.html) · [What the probe changes](REM-SIM-001.html)

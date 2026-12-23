@@ -121,6 +121,35 @@ class Pipeline(unittest.TestCase):
         self.assertTrue((self.tmp / "daily/2026-12-23.md").exists())
         self.assertIn("Journal outline", (self.tmp / "weekly/2026-W52.md").read_text())
 
+    def test_routine_log_and_reviewed_override(self):
+        draft = labnotes.extract(self.run)
+        sid = draft["id"]
+        auto = self.tmp / "bench"
+        auto.mkdir()
+        fields = {key: draft[key] for key in ("date", "outcome", "metrics")}
+        (auto / f"{sid}.json").write_text(json.dumps(fields))
+        (self.tmp / "experiments").mkdir()
+        (self.tmp / "mechanical").mkdir()
+        (self.tmp / "mechanical/Explore.html").touch()
+        notes = self.tmp / "experiments" / f"{sid}.qmd"
+        notes.write_text("Unreviewed conclusion")
+        with patch.object(sitebuild, "ROOT", self.tmp):
+            work = self.tmp / "work"
+            work.mkdir()
+            studies, feed, search = sitebuild.generate(work, [])
+            self.assertTrue(studies[0]["automatic"])
+            self.assertIn(sid, json.dumps(feed))
+            self.assertIn(sid, json.dumps(search))
+            page = (work / f"{sid}.qmd").read_text()
+            self.assertNotIn("Unreviewed conclusion", page)
+            self.assertNotIn("14:04", page)
+            self.assertIn("Awaiting review", page)
+            with patch.object(remora, "ROOT", self.tmp):
+                remora.promote(sid)
+            _, studies = sitebuild.records()
+            self.assertEqual(len(studies), 1)
+            self.assertNotIn("automatic", studies[0])
+
     def test_download_list(self):
         names = sitebuild.allowed()
         self.assertEqual(len([n for n in names if n.endswith(".kicad_pcb")]), 6)

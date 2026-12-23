@@ -53,10 +53,13 @@ def extract(folder):
         "remora(?:[._-][a-z0-9._-]+)?", obj.get("slug", ""), re.IGNORECASE
     ):
         return None
+    if obj["slug"].lower() != folder.name.split("_", 2)[2].lower():
+        return None
     status = obj.get("status")
     if status not in OUTCOMES or not obj.get("ended"):
         return None
     end = datetime.fromisoformat(obj["ended"])
+    date.fromisoformat(folder.name[:10])
     key = hashlib.sha256(folder.name.encode()).hexdigest()[:10].upper()
     rid = "REM-LAB-" + folder.name[:10].replace("-", "") + "-" + key
     metrics = []
@@ -165,3 +168,32 @@ def digests(folder, items):
             content = "\n".join(lines)
             if not path.exists() or path.read_text() != content:
                 path.write_text(content)
+
+
+def public_record(sid, data):
+    """Rebuild display text from the three allowed fields in a routine entry."""
+    if (
+        not re.fullmatch(r"REM-LAB-[0-9]{8}-[0-9A-F]{10}", sid)
+        or set(data) != {"date", "outcome", "metrics"}
+        or date.fromisoformat(data["date"]).isoformat() != data["date"]
+        or data["outcome"] not in OUTCOMES.values()
+        or not isinstance(data["metrics"], list)
+    ):
+        raise ValueError("Invalid automatic entry")
+    for label, value, unit in data["metrics"]:
+        if (
+            (label, unit) not in METRICS.values()
+            or type(value) not in (int, float)
+            or not math.isfinite(value)
+        ):
+            raise ValueError("Invalid automatic reading")
+    count = len(data["metrics"])
+    readings = "one numeric reading" if count == 1 else f"{count} numeric readings"
+    return dict(
+        data,
+        id=sid,
+        kind="Bench log",
+        automatic=True,
+        title=f"Bench session · {sid[-10:-4]}",
+        summary=f"{data['outcome']}. Automatic log with {readings}. Awaiting review.",
+    )

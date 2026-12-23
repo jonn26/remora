@@ -1,5 +1,19 @@
 A five-turn copper helix and a capacitor bank form a resonator. In a simple lumped model its frequency is **f₀ = 1 / (2π√LC)**. Changing the effective capacitance shifts the peak. The practical question is how much useful signal survives changes in coupling and loss.
 
+![Simplified RF equivalent with the tuning branch selected. The helix is at left. The dashed branch is optional trim. Relays, the detector and other loading paths are omitted.](assets/tank.svg){fig-alt="A helix in parallel with the capacitor bank, optional C8 and C9 trim and a branch containing C5 in series with the variable capacitance of the SiC pair."}
+
+C5 and the effective capacitance of the diode pair sit in series. Their combined capacitance is **C5 × Cpair / (C5 + Cpair)**. If C5 is small compared with the pair, it largely sets the value on its own. A large change in diode capacitance can then make a surprisingly small difference to the receiver.
+
+[Full receiver schematic](files/receiver.pdf) · [Board and assembly files](hardware.html)
+
+## How much can the peak move?
+
+@@tuning@@
+
+With the specified 6.8 pF at C5, the simulated shift over 0–10 V is about a quarter of the resonance width. In the 15.6 pF comparison it exceeds one width. The 15.6 pF curve also starts at a lower frequency, so it crosses 6.78 MHz. This is a candidate for comparison after measuring the coil and its surroundings.
+
+[See the absolute peaks and reproduce the sweep](REM-SIM-003.html)
+
 ## Five configurations on one coil
 
 **Reference.** A fixed capacitor branch sets a baseline. The bridge and the parked circuit still load the coil.

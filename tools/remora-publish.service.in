@@ -1,0 +1,11 @@
+[Unit]
+Description=Publish routine Remora notebook readings
+ConditionPathExists=%h/.config/remora-publisher/key
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/.local/share/remora-publisher
+ExecStart=/usr/bin/python3 -EBs publish.py --runs "@RUNS@" --since @SINCE@
+NoNewPrivileges=yes
+UMask=0077
+TimeoutStartSec=180

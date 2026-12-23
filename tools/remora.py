@@ -20,6 +20,7 @@ def fingerprint(source):
     for folder in [
         "website",
         "experiments",
+        "bench",
         "datasets",
         "hardware",
         "mechanical",
@@ -63,7 +64,16 @@ def review(runs, force=False):
 def promote(sid):
     if not re.fullmatch("REM-LAB-[0-9]{8}-[0-9A-F]{10}", sid):
         raise ValueError("Use a draft identifier from the local queue.")
-    draft = json.loads((STATE / "queue" / (sid + ".json")).read_text())
+    automatic = ROOT / "bench" / (sid + ".json")
+    if automatic.is_file():
+        from labnotes import public_record
+
+        draft = public_record(sid, json.loads(automatic.read_text()))
+        draft.pop("automatic")
+        draft["draft"] = True
+        draft["summary"] = f"{draft['outcome']}. See the reviewed session notes."
+    else:
+        draft = json.loads((STATE / "queue" / (sid + ".json")).read_text())
     if draft["id"] != sid or not draft.pop("draft", False):
         raise ValueError("Invalid private record")
     folder = ROOT / "experiments"

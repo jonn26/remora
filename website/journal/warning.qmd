@@ -8,11 +8,21 @@ For a simple fold, where two equilibrium branches meet, the square of the recove
 
 The development study supplied two opposite perturbations at each settled setting. In the ideal readings, all 36 approaches gave first forecasts within 1.57 mV of the simulated fold in induced drive. These were related sequences from nine known parameter sets. They gave us a way to develop the rule, with no independent test of how often it would cry wolf.
 
+Each parameter set was approached from both directions on two offset grids. We used the recovery between 0.5 and 2 ms after each disturbance. With the modeled uncertainty in voltage and timing, only six of the 36 first warnings survived every corner of the error bounds. A good estimate with ideal readings is a much easier test.
+
+[Forecasts CSV](files/forecasts.csv) · [Station pairs CSV](files/stations.csv) · [Model, script and replay instructions](files/warning.zip)
+
 ## A counterexample with nowhere to jump
 
 The control has one stable state. Its recovery rate falls smoothly as the drive rises, but always remains positive. At 995 mV the same rule predicted a jump around 1000.26 mV. Nothing jumped.
 
-That changes the question. Can any affordable second observation separate a coming transition from an ordinary change in loss? A useful trial would hide both the location and existence of the transition, give the forecaster only past readings and count false alarms as carefully as successful warnings.
+That changes the question. Can any affordable second observation separate a coming transition from an ordinary change in loss? We tried that question in a separate blind simulation later on 22 December. The forecaster could see past readings. The existence and location of a jump were hidden.
+
+## Why we stopped
+
+Neither review produced an accepted verdict. The follow-up broke its agreed single-worker rule, and a scoring tolerance had changed from 3 to 5 mV without being caught in review. We cannot count it as independent validation.
+
+The provisional results explain why we parked the idea. The squared-rate rule gave useful forecasts in six nominal cases, but smooth controls also raised alarms. Timing skew could mislead a second test based on the sign of the response. The downloads above cover the exploratory study only.
 
 This is an exploratory model note. The voltages describe the simulation. The prototype has no validated warning function.
 

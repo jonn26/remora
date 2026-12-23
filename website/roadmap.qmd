@@ -10,7 +10,9 @@ The N1-B receiver, revised N2 controller, A5 pickup, printed P1 link and W1 refe
 
 ## Then · Test self-tuning
 
-Compare fixed and passive reception with matched initial tuning. Add Frozen and Assisted to separate feedback from startup effects. Track failed starts and both sweep directions. Compare the capacitor voltage against a dark run.
+Use the [tuning sweep](REM-SIM-003.html) to compare the published capacitor population with alternatives after measuring the installed resonance. Compare fixed and passive reception with matched initial tuning. Add Frozen and Assisted to separate feedback from startup effects. Track failed starts and both sweep directions. Compare the capacitor voltage against a dark run.
+
+The [jump warning](warning.html) is on hold. The blind follow-up closed without an accepted verdict.
 
 ## Later · Revisit the pump model
 
