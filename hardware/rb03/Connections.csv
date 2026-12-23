@@ -1,0 +1,65 @@
+Ref,Value,Package,Population,Use,Specification,Pins
+J1,BUS,Reverse8,Fit,BUS,"2.54 mm 1x8, bottom entry pins, 2.54 mm body below PCB",1 P5 | 2 COLD | 3 N5 | 4 RUN | 5 VP | 6 VN | 7 COLD | 8 ID
+J2,SENSE,Reverse5,Fit,SENSE,"2.54 mm 1x5, bottom entry pins, 2.54 mm body below PCB",1 COLD | 2 GUARD | 3 COLD | 4 SEED | 5 COLD
+J3,SUPPLY,Pin3,Fit,SUPPLY,"2.54 mm 1x3, top entry, 2.54 mm body",1 RAW5 | 2 COLD | 3 RAWN
+J4,CONTROL,Pin9,Fit,CONTROL,"2.54 mm 1x9, top entry, 2.54 mm body",1 COLD | 2 ARM | 3 FIRE | 4 COLD | 5 CLEAR | 6 FEED | 7 PERMIT | 8 COLD | 9 RUN
+J5,SEED IN,Pin3,Fit,SEED IN,"2.54 mm 1x3, top entry, 2.54 mm body",1 COLD | 2 BURST | 3 COLD
+U1,TLV3502AIDR,SO8,Fit,,TLV3502AIDR,1 HIGH | 2 GUARD | 3 GUARD | 4 LOW | 5 COLD | 6 OKLO | 7 OKHI | 8 P5
+R1,10k,R0805,Fit,,1% thin film,1 P5 | 2 GUARD
+R2,10k,R0805,Fit,,1% thin film,1 GUARD | 2 COLD
+R3,12k,R0805,Fit,,1% thin film,1 P5 | 2 HIGH
+R4,1k,R0805,Fit,,1% thin film,1 HIGH | 2 LOW
+R5,12k,R0805,Fit,,1% thin film,1 LOW | 2 COLD
+C1,1n,C0805,Fit,,C0G 50 V,1 HIGH | 2 COLD
+C2,1n,C0805,Fit,,C0G 50 V,1 LOW | 2 COLD
+C3,100n,C0805,Fit,Local bypass,X7R 16 V,1 P5 | 2 COLD
+D1,BAT54H,SOD323,Fit,Low veto at asynchronous clear,BAT54HW-7-F,2 CLEAR | 1 OKHI
+D2,BAT54H,SOD323,Fit,Low veto at asynchronous clear,BAT54HW-7-F,2 CLEAR | 1 OKLO
+R6,1k,R0805,Fit,,1% thin film,1 P5 | 2 CLEAR
+U2,LM339BDR,SO14,Fit,,LM339BDR,1 CLEAR | 2 CLEAR | 3 P5 | 4 NEGCHK | 5 NREF | 6 ONE | 7 PERMIT | 8 ID | 9 ONE | 10 MAXT | 11 ONE | 12 COLD | 13 CLEAR | 14 CLEAR
+R7,10k,R0805,Fit,,1% thin film,1 P5 | 2 NEGCHK
+R8,10k,R0805,Fit,,1% thin film,1 NEGCHK | 2 COLD
+R9,15k,R0805,Fit,,1% thin film,1 NEGCHK | 2 N5
+R10,60k4,R0805,Fit,,1% thin film,1 P5 | 2 NREF
+R11,10k,R0805,Fit,,1% thin film,1 NREF | 2 COLD
+R12,10k,R0805,Fit,,1% thin film,1 P5 | 2 ONE
+R13,4k99,R0805,Fit,,1% thin film,1 ONE | 2 COLD
+R14,10k,R0805,Fit,,1% thin film,1 PERMIT | 2 COLD
+R15,10k,R0805,Fit,Dry contact FEED to PERMIT,1% thin film,1 P5 | 2 FEED
+R16,10k,R0805,Fit,,1% thin film,1 ID | 2 P5
+C4,100n,C0805,Fit,Local bypass,X7R 16 V,1 P5 | 2 COLD
+U3,SN74AHC74DR,SO14,Fit,,SN74AHC74DR,1 CLEAR | 2 P5 | 3 ARM | 4 P5 | 5 LIVE | 6 IDLE | 7 COLD | 8 None | 9 RUN | 10 P5 | 11 FIRE | 12 P5 | 13 LIVE | 14 P5
+R17,10k,R0805,Fit,,1% thin film,1 ARM | 2 COLD
+R18,10k,R0805,Fit,,1% thin film,1 FIRE | 2 COLD
+R19,100k,R0805,Fit,,1% thin film,1 LIVE | 2 MAXT
+C5,10n,C0805,Fit,,X7R 16 V,1 MAXT | 2 COLD
+C6,100n,C0805,Fit,Local bypass,X7R 16 V,1 P5 | 2 COLD
+U4,MCP120-450DI/TO,TO92,Fit,D pinout. Form outer leads to 1.65 mm pitch,MCP120-450DI/TO,1 CLEAR | 2 P5 | 3 COLD
+F1,0.5A,R1206,Fit,Secondary fuse. External current limit required,0466.500NRHF,1 RAW5 | 2 P5
+F2,0.5A,R1206,Fit,Secondary fuse. External current limit required,0466.500NRHF,1 RAWN | 2 N5
+Q1,AO3401A,S23,Fit,,AO3401A,1 IDLE | 2 P5 | 3 VP
+Q2,AO3400A,S23,Fit,,AO3400A,1 GNEG | 2 N5 | 3 VN
+Q3,MMBT3906-7-F,S23,Fit,,MMBT3906-7-F,1 PBASE | 2 P5 | 3 COLDN
+R20,4k7,R0805,Fit,,1% thin film,1 P5 | 2 IDLE
+R21,10k,R0805,Fit,,1% thin film,1 IDLE | 2 PBASE
+R22,4k7,R0805,Fit,,1% thin film,1 COLDN | 2 GNEG
+R23,4k7,R0805,Fit,,1% thin film,1 GNEG | 2 N5
+C7,4.7u,C1206,Fit,,X7R 16 V,1 P5 | 2 COLD
+C8,4.7u,C1206,Fit,,X7R 16 V,1 N5 | 2 COLD
+U5,ADG619BRMZ,MS8,Fit,RUN low selects COLD,ADG619BRMZ,1 SEED | 2 COLD | 3 COLD | 4 P5 | 5 None | 6 RUN | 7 N5 | 8 BURST
+C9,100n,C0805,Fit,Local bypass,X7R 16 V,1 P5 | 2 COLD
+C10,100n,C0805,Fit,Local bypass,X7R 16 V,1 N5 | 2 COLD
+R24,49R9,R0805,Fit,,1% thin film,1 BURST | 2 COLD
+R25,10k,R0805,Fit,,1% thin film,1 RUN | 2 COLD
+TP1,COLD,Pad,PCB,,PCB,1 COLD
+TP2,GUARD,Pad,PCB,,PCB,1 GUARD
+TP3,MAXT,Pad,PCB,,PCB,1 MAXT
+TP4,CLEAR,Pad,PCB,,PCB,1 CLEAR
+TP5,LIVE,Pad,PCB,,PCB,1 LIVE
+TP6,RUN,Pad,PCB,,PCB,1 RUN
+TP7,NEGCHK,Pad,PCB,,PCB,1 NEGCHK
+TP8,NREF,Pad,PCB,,PCB,1 NREF
+TP9,ONE,Pad,PCB,,PCB,1 ONE
+TP10,ID,Pad,PCB,,PCB,1 ID
+TP11,SEED,Pad,PCB,,PCB,1 SEED
+R26,12k,R0805,Fit,,1% thin film,1 ID | 2 COLD

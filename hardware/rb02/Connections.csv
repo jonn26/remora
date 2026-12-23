@@ -1,0 +1,63 @@
+Ref,Value,Package,Population,Use,Specification,Pins
+J1,BUS,Reverse8,Fit,BUS,"2.54 mm 1x8, bottom entry pins, 2.54 mm body below PCB",1 P5 | 2 COLD | 3 N5 | 4 RUN | 5 VP | 6 VN | 7 COLD | 8 ID
+J2,LOOP,Reverse5,Fit,LOOP,"2.54 mm 1x5, bottom entry pins, 2.54 mm body below PCB",1 COLD | 2 TAP | 3 COLD | 4 DRV | 5 COLD
+R1,0R,R0805,Fit,Card presence,1% thin film,1 ID | 2 COLD
+U1,AD8065ARZ,SO8,Fit,,AD8065ARZ,1 None | 2 NF | 3 TAP | 4 VN | 5 None | 6 BUF | 7 VP | 8 None
+R2,301,R0805,Fit,,1% thin film,1 NF | 2 BUF
+R3,100,R0805,Fit,,1% thin film,1 NF | 2 COLD
+C1,100n,C0805,Fit,Local bypass,X7R 16 V,1 VP | 2 COLD
+C2,100n,C0805,Fit,Local bypass,X7R 16 V,1 VN | 2 COLD
+R4,232,R0805,Fit,,1% thin film,1 BUF | 2 LP
+C3,100p,C0805,Fit,,C0G 50 V,1 LP | 2 COLD
+C4,100p,C0805,Fit,,C0G 50 V,1 BUF | 2 HP
+R5,232,R0805,Fit,,1% thin film,1 HP | 2 COLD
+U2,AD835ARZ,SO8,Fit,,AD835ARZ,1 YA1 | 2 YB1 | 3 VN | 4 COLD | 5 MIX1 | 6 VP | 7 COLD | 8 LP
+U3,AD835ARZ,SO8,Fit,,AD835ARZ,1 YA2 | 2 YB2 | 3 VN | 4 COLD | 5 MIX2 | 6 VP | 7 COLD | 8 HP
+C5,100n,C0805,Fit,Local bypass,X7R 16 V,1 VP | 2 COLD
+C6,100n,C0805,Fit,Local bypass,X7R 16 V,1 VN | 2 COLD
+C7,100n,C0805,Fit,Local bypass,X7R 16 V,1 VP | 2 COLD
+C8,100n,C0805,Fit,Local bypass,X7R 16 V,1 VN | 2 COLD
+U4,AD8065ARZ,SO8,Fit,,AD8065ARZ,1 None | 2 SUM | 3 COLD | 4 VN | 5 None | 6 OUT | 7 VP | 8 None
+R6,150,R0805,Fit,,1% thin film,1 MIX1 | 2 SUM
+R7,150,R0805,Fit,,1% thin film,1 MIX2 | 2 SUM
+R8,909,R0805,Fit,,1% thin film,1 SUM | 2 OUT
+C9,100n,C0805,Fit,Local bypass,X7R 16 V,1 VP | 2 COLD
+C10,100n,C0805,Fit,Local bypass,X7R 16 V,1 VN | 2 COLD
+R9,49R9,R0805,Fit,,1% thin film,1 OUT | 2 TEST
+R10,DNP 0R,R0805,DNP,Physical loop break. Omit for calibration,1% thin film,1 TEST | 2 LINK
+U6,ADG619BRMZ,MS8,Fit,RUN low selects COLD,ADG619BRMZ,1 DRV | 2 COLD | 3 COLD | 4 P5 | 5 None | 6 RUN | 7 N5 | 8 LINK
+C11,100n,C0805,Fit,Local bypass,X7R 16 V,1 P5 | 2 COLD
+C12,100n,C0805,Fit,Local bypass,X7R 16 V,1 N5 | 2 COLD
+R11,10k,R0805,Fit,,1% thin film,1 RUN | 2 COLD
+U5,AD835ARZ,SO8,Fit,,AD835ARZ,1 BUF | 2 COLD | 3 VN | 4 COLD | 5 SQ | 6 VP | 7 COLD | 8 BUF
+C13,100n,C0805,Fit,Local bypass,X7R 16 V,1 VP | 2 COLD
+C14,100n,C0805,Fit,Local bypass,X7R 16 V,1 VN | 2 COLD
+R12,1k,R0805,Fit,,1% thin film,1 SQ | 2 AVG1
+C15,150p,C0805,Fit,,C0G 50 V,1 AVG1 | 2 COLD
+U7,TLV9062IDR,SO8,Fit,,TLV9062IDR,1 AVG2 | 2 AVG2 | 3 AVG1 | 4 COLD | 5 REF | 6 ERR | 7 SCALE | 8 VP
+R13,1k,R0805,Fit,,1% thin film,1 AVG2 | 2 ERR
+R14,2k32,R0805,Fit,,1% thin film,1 ERR | 2 SCALE
+C16,68p,C0805,Fit,,C0G 50 V,1 ERR | 2 SCALE
+R15,18k2,R0805,Fit,,1% thin film,1 VP | 2 REF
+R16,1k,R0805,Fit,,1% thin film,1 REF | 2 COLD
+C17,100n,C0805,Fit,Local bypass,X7R 16 V,1 VP | 2 COLD
+RV1,5k,Trim,Fit,Set wiper to COLD first,3296W-1-502LF,1 COLD | 2 WT1 | 3 SCALE
+RV2,5k,Trim,Fit,Set wiper to COLD first,3296W-1-502LF,1 COLD | 2 WT2 | 3 SCALE
+C18,4.7u,C1206,Fit,,X7R 16 V,1 VP | 2 COLD
+C19,4.7u,C1206,Fit,,X7R 16 V,1 VN | 2 COLD
+TP1,BUF,Pad,PCB,,PCB,1 BUF
+TP2,TEST,Pad,PCB,,PCB,1 TEST
+TP3,LINK,Pad,PCB,,PCB,1 LINK
+TP4,SCALE,Pad,PCB,,PCB,1 SCALE
+TP5,COLD,Pad,PCB,,PCB,1 COLD
+TP6,DRV,Pad,PCB,,PCB,1 DRV
+TP7,WT1,Pad,PCB,,PCB,1 WT1
+TP8,WT2,Pad,PCB,,PCB,1 WT2
+R20,0R,R0805,Fit,Fit pair 1 or pair 2 only,1% thin film,1 YA1 | 2 COLD
+R21,0R,R0805,Fit,Fit pair 1 or pair 2 only,1% thin film,1 YB1 | 2 WT1
+R22,DNP 0R,R0805,DNP,Fit pair 1 or pair 2 only,1% thin film,1 YA1 | 2 WT1
+R23,DNP 0R,R0805,DNP,Fit pair 1 or pair 2 only,1% thin film,1 YB1 | 2 COLD
+R24,0R,R0805,Fit,Fit pair 1 or pair 2 only,1% thin film,1 YA2 | 2 COLD
+R25,0R,R0805,Fit,Fit pair 1 or pair 2 only,1% thin film,1 YB2 | 2 WT2
+R26,DNP 0R,R0805,DNP,Fit pair 1 or pair 2 only,1% thin film,1 YA2 | 2 WT2
+R27,DNP 0R,R0805,DNP,Fit pair 1 or pair 2 only,1% thin film,1 YB2 | 2 COLD

@@ -152,7 +152,11 @@ class Pipeline(unittest.TestCase):
 
     def test_download_list(self):
         names = sitebuild.allowed()
-        self.assertEqual(len([n for n in names if n.endswith(".kicad_pcb")]), 6)
+        projects = [row[0] for row in sitebuild.BOARDS + sitebuild.TWIN]
+        self.assertCountEqual(
+            [Path(n).parent.name for n in names if n.endswith(".kicad_pcb")],
+            projects,
+        )
         self.assertFalse(
             any(s in n for n in names for s in [".private", "/orders/", ".kicad_prl"])
         )

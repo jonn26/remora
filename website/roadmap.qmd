@@ -14,6 +14,10 @@ Use the [tuning sweep](REM-SIM-003.html) to compare the published capacitor popu
 
 The [jump warning](warning.html) is on hold. The blind follow-up closed without an accepted verdict.
 
+## Second station · Review A0
+
+[Explore the twin assembly and three new board designs](twin.html). Verify the physical fit and passive range first. A broken-loop calibration and fault tests on a dummy must precede any gain experiment.
+
 ## Later · Revisit the pump model
 
 Use measured losses to update the model. Independent protection, isolation and thermal qualification remain open. The adapter and simulation results carry no permission for amplified operation.

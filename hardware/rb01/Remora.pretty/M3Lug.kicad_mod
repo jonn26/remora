@@ -1,0 +1,8 @@
+(footprint "M3Lug" (version 20221018) (generator pcbnew)
+ (layer "F.Cu")(descr "Remora twin M3Lug") (attr through_hole exclude_from_bom exclude_from_pos_files)
+ (fp_text reference "REF**" (at 0 -2) (layer "F.SilkS") hide (effects(font(size .75 .75)(thickness .12))))
+ (fp_text value "M3Lug" (at 0 0) (layer "F.Fab") hide (effects(font(size .75 .75)(thickness .12))))
+ (fp_rect(start -4.500 -4.500)(end 4.500 4.500)(layer "F.CrtYd")(width 0.05)(fill none))
+ (fp_rect(start -4.300 -4.300)(end 4.300 4.300)(layer "F.Fab")(width 0.1)(fill none))
+ (pad "1" thru_hole circle(at 0.0000 0.0000)(size 8.5 8.5)(drill 3.4)(layers "*.Cu" "*.Mask"))
+(model "${KIPRJMOD}/Twin.3dshapes/M3Lug.step"(offset(xyz 0 0 0))(scale(xyz 1 1 1))(rotate(xyz 0 0 0))))

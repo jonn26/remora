@@ -1,0 +1,8 @@
+(footprint "Pad" (version 20221018) (generator pcbnew)
+ (layer "F.Cu")(descr "Remora twin Pad") (attr smd exclude_from_bom exclude_from_pos_files)
+ (fp_text reference "REF**" (at 0 -2) (layer "F.SilkS") hide (effects(font(size .75 .75)(thickness .12))))
+ (fp_text value "Pad" (at 0 0) (layer "F.Fab") hide (effects(font(size .75 .75)(thickness .12))))
+ (fp_rect(start -0.925 -0.925)(end 0.925 0.925)(layer "F.CrtYd")(width 0.05)(fill none))
+ (fp_rect(start -0.725 -0.725)(end 0.725 0.725)(layer "F.Fab")(width 0.1)(fill none))
+ (pad "1" smd circle(at 0.0000 0.0000)(size 1.35 1.35)(layers "F.Cu" "F.Mask"))
+)

@@ -1,0 +1,37 @@
+Ref,Value,Package,Population,Use,Specification,Pins
+TP11,HOT,M3Lug,PCB,,PCB,1 HOT
+TP13,COLD,M3Lug,PCB,,PCB,1 COLD
+J1,RB02,Socket8,Fit,RB02,"2.54 mm 1x8, 8.5 mm body",1 P5 | 2 COLD | 3 N5 | 4 RUN | 5 VP | 6 VN | 7 COLD | 8 ID
+J2,RB02,Socket5,Fit,RB02,"2.54 mm 1x5, 8.5 mm body",1 COLD | 2 TAP | 3 COLD | 4 DRV | 5 COLD
+J3,RB03,Socket8,Fit,RB03,"2.54 mm 1x8, 8.5 mm body",1 P5 | 2 COLD | 3 N5 | 4 RUN | 5 VP | 6 VN | 7 COLD | 8 ID
+J4,RB03,Socket5,Fit,RB03,"2.54 mm 1x5, 8.5 mm body",1 COLD | 2 GUARD | 3 COLD | 4 SEED | 5 COLD
+C1,47p,C1206,Fit,Bank,"C0G 1% 100 V, select by measurement",1 COLD | 2 HOT
+C2,47p,C1206,Fit,Bank,"C0G 1% 100 V, select by measurement",1 COLD | 2 HOT
+C3,47p,C1206,Fit,Bank,"C0G 1% 100 V, select by measurement",1 COLD | 2 HOT
+C4,DNP 15p,C1206,DNP,Bank,"C0G 1% 100 V, select by measurement",1 COLD | 2 HOT
+C5,DNP 15p,C1206,DNP,Bank,"C0G 1% 100 V, select by measurement",1 COLD | 2 HOT
+C6,DNP 15p,C1206,DNP,Bank,"C0G 1% 100 V, select by measurement",1 COLD | 2 HOT
+C7,DNP 15p,C1206,DNP,Bank,"C0G 1% 100 V, select by measurement",1 COLD | 2 HOT
+C8,DNP 8.2p,C1206,DNP,Bank,"C0G 1% 100 V, select by measurement",1 HOT | 2 COLD
+C9,DNP 4.3p,C1206,DNP,Bank,"C0G 1% 100 V, select by measurement",1 HOT | 2 COLD
+C10,DNP 2.2p,C1206,DNP,Bank,"C0G 1% 100 V, select by measurement",1 HOT | 2 COLD
+C11,DNP 1p,C1206,DNP,Bank,"C0G 1% 100 V, select by measurement",1 HOT | 2 COLD
+C12,DNP 0.5p,C1206,DNP,Bank,"C0G 1% 100 V, select by measurement",1 HOT | 2 COLD
+C13,DNP FINE,C1206,DNP,Fixed fine selection after installed sweep,"C0G 1% 100 V, select by measurement",1 HOT | 2 COLD
+C14,DNP TRIM,C1206,DNP,Fixed fine selection after installed sweep,"C0G 1% 100 V, select by measurement",1 HOT | 2 COLD
+C20,10p,C0805,Fit,,C0G 50 V,1 HOT | 2 TAP
+C21,27p,C0805,Fit,,C0G 50 V,1 COLD | 2 TAP
+C22,DNP 3p,C0805,DNP,"Dummy only, match total Cin",C0G 50 V,1 COLD | 2 TAP
+R20,1M,R0805,Fit,,1% thin film,1 COLD | 2 TAP
+R21,DNP 12k1,R0805,DNP,Populate exactly one return after characterization,1% thin film,1 HOT | 2 INJ
+R22,DNP 3k32,R0805,DNP,Alternate only,1% thin film,1 HOT | 2 INJ
+C23,4.7n,C0805,Fit,,C0G 50 V,1 INJ | 2 DRV
+C24,10p,C0805,Fit,,C0G 50 V,1 GUARD | 2 HOT
+C25,27p,C0805,Fit,,C0G 50 V,1 GUARD | 2 COLD
+C26,DNP 0.5p,C0805,DNP,"Coupled seed, leave open initially",C0G 50 V,1 SEED | 2 HOT
+R23,1M,R0805,Fit,Static return only,1% thin film,1 GUARD | 2 COLD
+R24,DNP 49R9,R0805,DNP,"Dummy only, remove for active card",1% thin film,1 COLD | 2 DRV
+TP1,TAP,Pad,PCB,,PCB,1 TAP
+TP2,GUARD,Pad,PCB,,PCB,1 GUARD
+TP3,DRV,Pad,PCB,,PCB,1 DRV
+TP4,COLD,Pad,PCB,,PCB,1 COLD

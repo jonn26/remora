@@ -4,6 +4,13 @@
   "notes": [
     {
       "date": "2026-12-23",
+      "kind": "Design",
+      "title": "A modular second helix",
+      "summary": "Explore a passive carrier, a removable vector feedback card and an independent inhibit. KiCad and nominal fit checks are complete. Bench qualification is open.",
+      "target": "twin"
+    },
+    {
+      "date": "2026-12-23",
       "kind": "Analysis",
       "title": "The tuning range is narrower than the peak",
       "summary": "The specified C5 gives just 7.2 kHz of simulated movement over 0–10 V. Could a different series capacitor make the effect easier to measure?",

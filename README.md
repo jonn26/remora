@@ -14,7 +14,8 @@
 
 * [v0.1 fabrication files](https://github.com/jonn26/remora/releases/tag/v0.1) include five separate Gerber and drill archives. See the [stackups and fabrication notes](hardware/FABRICATION.md).
 
-* [Hardware](hardware/README.md) includes six editable KiCad projects, the revised N2 supervisor footprint and the separate I1 adapter.
+* [Hardware](hardware/README.md) includes the six original KiCad projects, the revised N2 supervisor footprint and the separate I1 adapter.
+* [Twin station A0](https://jonn26.github.io/remora/twin.html) adds a [passive carrier and two removable cards](hardware/Twin.md) for a second helix. [Offline 3D viewer](mechanical/twin/Twin.html) and [fit checks](mechanical/twin/README.md). Unbuilt, with protection and RF validation pending.
 * [Mechanics](mechanical/README.md) includes printable models and an offline 3D viewer (24.8 MB). Open the downloaded viewer in a WebGL browser.
 * [Studies and replay instructions](simulations/README.md) cover measurement loading, storage capacitor charging and the tuning range. The [jump warning model](simulations/warning) is a separate exploratory study. The [CSV datasets](datasets) include the comparison cases omitted from the plots.
 * [Controller development](firmware/README.md) covers the relay mock and energy utility.
@@ -40,7 +41,7 @@ python3 -B firmware/control/test_energy.py
 python3 -B simulations/replay.py
 ```
 
-The relay test needs GCC. Simulation replay needs ngspice, tested with 42. KiCad 9.0.9 was used to check the six layouts. The tests do not operate instruments.
+The relay test needs GCC. Simulation replay needs ngspice, tested with 42. KiCad 9.0.9 was used to check the six original layouts and the three twin designs. The tests do not operate instruments.
 
 ## Contributing and reuse
 

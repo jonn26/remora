@@ -61,6 +61,27 @@ BOARDS = [
 ]
 
 
+TWIN = [
+    ("rb01", "RB01", "Passive carrier"),
+    ("rb02", "RB02", "Vector feedback"),
+    ("rb03", "RB03", "Trip and inhibit"),
+]
+
+
+def twin_links():
+    cards = []
+    for folder, code, label in TWIN:
+        cards.append(
+            f'<section class="board"><a class="enlarge" href="files/{folder}.png" aria-label="Enlarge {code}">'
+            f'<img src="files/{folder}.png" alt="Top view of {code}"><span>Enlarge ↗</span></a>'
+            f"<h3>{code} · {label}</h3>"
+            f'<a href="files/{folder}.zip">KiCad ↓</a><a href="files/{code}.step">STEP</a>'
+            f'<a href="files/{folder}.pdf">Schematic</a><a href="files/{folder}-fit.pdf">1:1 fit</a>'
+            f'<a href="files/{folder}-bom.csv">BOM</a></section>'
+        )
+    return '<div class="boardgrid">' + "".join(cards) + "</div>"
+
+
 def read(path):
     return json.loads(path.read_text())
 
@@ -223,6 +244,33 @@ def exports(out, studies):
             ],
             approved,
         )
+    for folder, code, _ in TWIN:
+        prefix = "hardware/" + folder
+        bundle(d / (folder + ".zip"), [prefix, "hardware/Twin.md"], approved)
+        for src, dest in [
+            ("Board.png", folder + ".png"),
+            ("Fit_1to1.pdf", folder + "-fit.pdf"),
+            ("Schematic.pdf", folder + ".pdf"),
+            ("Connections.csv", folder + "-bom.csv"),
+            (code + ".step", code + ".step"),
+        ]:
+            relative = prefix + "/" + src
+            if relative not in approved:
+                raise ValueError("Unreviewed file " + relative)
+            shutil.copyfile(ROOT / relative, d / dest)
+    for file in ["Twin.html", "Twin.glb", "Stack.step", "Spacer_11p04.stl", "fit.txt"]:
+        relative = "mechanical/twin/" + file
+        if relative not in approved:
+            raise ValueError("Unreviewed file " + relative)
+        shutil.copyfile(
+            ROOT / relative, d / ("twin-fit.txt" if file == "fit.txt" else file)
+        )
+    bundle(
+        d / "twin.zip",
+        ["hardware/" + folder for folder, *_ in TWIN]
+        + ["hardware/Twin.md", "mechanical/twin"],
+        approved,
+    )
     for file in [
         "hardware/Assembly.csv",
         "hardware/A5_Population.csv",
@@ -349,8 +397,19 @@ def generate(work, extra):
         "hardware",
         "Design files · KiCad 9",
         "Five station boards and a separate pump adapter. Every layout is a prototype. Physical fit, operating limits and RF performance still need measurement.",
-        raw(hardware()),
+        raw(
+            '<p class="notice"><a href="twin.html">Explore the second helix and three A0 boards →</a> '
+            "Open the 3D model, fit checks and editable designs.</p>" + hardware()
+        ),
         True,
+    )
+    page(
+        "twin",
+        "A modular second helix",
+        "hardware",
+        "Design review · RB01 / RB02 / RB03",
+        "One passive carrier and two removable cards let the second station start as a linear reference and later test controlled feedback.",
+        (WEB / "twin.qmd").read_text() + raw(twin_links()),
     )
     page(
         "notebook",

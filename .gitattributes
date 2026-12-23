@@ -11,3 +11,6 @@ mechanical/Explore.html binary
 *.wrl -text
 
 simulations/warning/model.py text eol=lf
+*.glb binary
+*.step -text whitespace=-blank-at-eof,-blank-at-eol
+mechanical/twin/Twin.html binary

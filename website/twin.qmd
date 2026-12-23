@@ -1,0 +1,27 @@
+[Open the full 3D viewer](files/Twin.html) · [Download all three projects](files/twin.zip) · [Stack STEP](files/Stack.step) · [Station GLB](files/Twin.glb)
+
+```{=html}
+<iframe title="Interactive 3D assembly of the Remora twin" src="files/Twin.html" style="display:block;width:100%;height:620px;border:1px solid #c4d6d5;border-radius:12px"></iframe>
+```
+
+Select **Exploded** to see how the blue feedback card and red inhibit card mount over the green carrier. The original receiver remains intact on the other station. These boards replace its upper assembly on a second copy of the winding and frame.
+
+> A0 is an unbuilt engineering prototype. The model and electrical checks do not establish physical fit, safe limits, closed-loop stability or protective performance. No PA or pump connection is supported. The v0.1 fabrication files are unchanged.
+
+## Three boards with separate jobs
+
+**RB01 · Passive twin** replaces the N1-B mechanically. A selectable capacitor bank, two independent dividers and removable injection links let the twin work with both cards absent. Start with measured passive resonance and loss. The stock receiver's electronics stay out of that reference measurement.
+
+**RB02 · Vector feedback** combines two phase components with signed weights and analog gain compression. The return link is unpopulated by default. Measure the broken loop into a representative dummy first. Phase error can mimic the detuning the experiment seeks to measure.
+
+**RB03 · Independent inhibit** uses its own pickup, window detector, card and permit checks, rail supervision and timed latches. It requests driver and seed blanking and disconnects the gain rails. It shares the floating supply and still requires independent external current limiting and disconnection. No fault response has been qualified.
+
+## Fit and verification
+
+The 100 × 80 mm carrier matches all four post holes and both strap terminals in the current receiver layout. The 43 × 78 mm cards share those posts. The nominal 11.04 mm board gap depends on real connector seating. All 26 mating positions match by coordinate and net. The cards leave a 12 mm central lane. The closest modeled card part to a screw head is about 1.6 mm away.
+
+[Fit report](files/twin-fit.txt) · [Spacer STL](files/Spacer_11p04.stl) · [Mechanical guide](https://github.com/jonn26/remora/blob/main/mechanical/twin/README.md) · [Circuit details and test plan](https://github.com/jonn26/remora/blob/main/hardware/Twin.md)
+
+## Editable designs
+
+Each download includes a KiCad 9 project, local symbols, footprints, STEP envelopes, engineering BOM, placement table, schematic, full-scale layout and check reports. Print at actual size and verify the post pitch. The schematics use passive pin types for IC blocks. A manual review of signal directions and fault behavior is still required.

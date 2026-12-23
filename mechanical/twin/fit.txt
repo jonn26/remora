@@ -1,0 +1,18 @@
+RB01 STEP import valid, 203 solids
+RB02 STEP import valid, 473 solids
+RB03 STEP import valid, 517 solids
+Sockets to nonmating card parts     4.221 mm    RB01_J3_1 / RB03_C4_1
+Carrier to card spacers     25.999 mm    RB01_C3_1 / Spacer_1
+Card to card     12.000 mm    RB02_board / RB03_board
+Cards to terminal hardware     8.387 mm    RB02_J1_0 / stack.lugs_0
+Card parts to post hardware     1.586 mm    RB02_RV1_0 / Head_0
+Carrier parts to terminal hardware     6.935 mm    RB01_J1_1 / stack.lugs_0
+Carrier parts to top ring     21.117 mm    RB01_C3_1 / rx.top_0
+Carrier parts to straps     5.949 mm    RB01_J1_1 / rx.return_0
+Stack to P1     61.973 mm    Screw_2 / P1.board_0
+Board drills to screw shafts     0.299 mm    RB03_board / Screw_3
+Card leads to lower components     4.854 mm    RB02_J2_0 / RB01_C20_1
+RB01 component-to-component collisions excluding the same package = 0
+RB02 component-to-component collisions excluding the same package = 0
+RB03 component-to-component collisions excluding the same package = 0
+Nominal CAD distances only. Mated contacts, seating faces, cables to the headers, physical tolerances, RF isolation and powered behavior require separate checks.

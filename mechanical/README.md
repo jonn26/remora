@@ -1,5 +1,7 @@
 # Station geometry
 
+For the three A0 additions, see the [twin assembly, fit checks and 3D viewer](twin/README.md).
+
 Open [Explore.html](Explore.html) (24.8 MB) directly in a WebGL browser. The model includes simplified part envelopes. The [P1 report](Link_fit.txt) covers 27 modelled positions. The upper assembly [fit report](fit.txt) covers nominal placements. They describe CAD geometry only.
 
 * **print** contains the five-turn frame and spacers, disk carrier, battery enclosure and fit samples. Use two of each spacer and one each of the remaining station parts. The PCB gauge and small fit samples are separate checks.
