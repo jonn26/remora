@@ -5,8 +5,8 @@
     {
       "date": "2026-12-23",
       "kind": "Design",
-      "title": "A modular second helix",
-      "summary": "Explore a passive carrier, a removable vector feedback card and an independent inhibit. KiCad and nominal fit checks are complete. Bench qualification is open.",
+      "title": "Can two coils remember a starting tone?",
+      "summary": "A brief tone selected one of two frequencies in simulation. Meet the three boards designed to test it and explore how spacing and load change the prediction.",
       "target": "twin"
     },
     {

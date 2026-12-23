@@ -1,27 +1,194 @@
-[Open the full 3D viewer](files/Twin.html) · [Download all three projects](files/twin.zip) · [Stack STEP](files/Stack.step) · [Station GLB](files/Twin.glb)
-
 ```{=html}
-<iframe title="Interactive 3D assembly of the Remora twin" src="files/Twin.html" style="display:block;width:100%;height:620px;border:1px solid #c4d6d5;border-radius:12px"></iframe>
+<link rel="stylesheet" href="assets/twin.css">
+<div class="twin-jump">
+<a href="#boards">Meet the boards</a><a href="#seed">Starting tones</a><a href="#spacing">Try the model</a><a href="#assembly">3D assembly</a><a href="files/twin.zip">KiCad ↓</a>
+</div>
+<figure class="twin-pair">
+<a href="#assembly" aria-label="Jump to the interactive 3D assembly">
+<img src="assets/Twin_pair.png" width="1631" height="1120" alt="CAD view of two side-by-side copper helices. The new carrier and two plug-in cards sit on the left helix. The original receiver with its tilting pickup is on the right.">
+</a>
+<figcaption><div><b>A · The twin</b>Passive coil or feedback source</div><div><b>B · Original Remora</b>Receiver and load</div></figcaption>
+</figure>
 ```
 
-Select **Exploded** to see how the blue feedback card and red inhibit card mount over the green carrier. The original receiver remains intact on the other station. These boards replace its upper assembly on a second copy of the winding and frame.
+Imagine sliding a wireless receiver away from its source. The signal fades. How much of the drop comes from weaker magnetic coupling? How much could we recover by changing frequency?
 
-> A0 is an unbuilt engineering prototype. The model and electrical checks do not establish physical fit, safe limits, closed-loop stability or protective performance. No PA or pump connection is supported. The v0.1 fabrication files are unchanged.
+Remora already lets us change [how the receiver tunes](theory.html). A second helix would let us change **how the source responds**, too. We could measure the same pair with the feedback removed, let the source choose its frequency, then see whether the receiver's own tuning still helps.
 
-## Three boards with separate jobs
+One simulation gave us a reason to build in a separate starting signal. **The same pair settled at different frequencies in two runs**, depending on the brief tone that started it. [See the two runs and the control](#seed).
 
-**RB01 · Passive twin** replaces the N1-B mechanically. A selectable capacitor bank, two independent dividers and removable injection links let the twin work with both cards absent. Start with measured passive resonance and loss. The stock receiver's electronics stay out of that reference measurement.
+> **A0 is an unbuilt design.** The results below come from models. Physical fit, stability and shutdown still need testing. Keep the power amplifier and pump disconnected. The [original fabrication release](https://github.com/jonn26/remora/releases/tag/v0.1) is unchanged.
 
-**RB02 · Vector feedback** combines two phase components with signed weights and analog gain compression. The return link is unpopulated by default. Measure the broken loop into a representative dummy first. Phase error can mimic the detuning the experiment seeks to measure.
+## What each board makes possible {#boards}
 
-**RB03 · Independent inhibit** uses its own pickup, window detector, card and permit checks, rail supervision and timed latches. It requests driver and seed blanking and disconnects the gain rails. It shares the floating supply and still requires independent external current limiting and disconnection. No fault response has been qualified.
+The three boards share station A. RB01 can work alone. RB02 adds feedback and RB03 gives us a separate way to interrupt it. Station B keeps its original N1-B receiver throughout.
 
-## Fit and verification
+::: {#rb01 .board .twin-board}
+@@rb01@@
 
-The 100 × 80 mm carrier matches all four post holes and both strap terminals in the current receiver layout. The 43 × 78 mm cards share those posts. The nominal 11.04 mm board gap depends on real connector seating. All 26 mating positions match by coordinate and net. The cards leave a 12 mm central lane. The closest modeled card part to a screw head is about 1.6 mm away.
+::: {.twin-copy}
+### RB01 · Passive carrier
+
+**How much changes just by bringing the coils closer?** Start with both coils passive. Tune each separately, then look for the two ways they can ring together. Their frequencies, relative phase and decay tell us about magnetic coupling and loss before we add gain.
+
+The removable cards give us a control. If a shift appears with an unpowered card or a dummy load in place, the extra copper or capacitance could explain it.
+
+::: {.twin-more}
+<details>
+<summary>Inside the tuning bank</summary>
+
+Three 47 pF capacitors give a 141 pF base. At the estimated 2.86 µH, the target of 6.78 MHz needs about 192.66 pF. The two sensing dividers together use about 15 pF, leaving **36.66 pF for trim and stray capacitance**. Fixed capacitor sites allow coarse and fine adjustment.
+
+Both pickups matter. Near the target, an extra 0.05 pF can shift a single coil by about 880 Hz. The installed coil and both sensor loads need measuring after each change.
+
+</details>
+:::
+:::
+:::
+
+::: {#rb02 .board .twin-board}
+@@rb02@@
+
+::: {.twin-copy}
+### RB02 · Vector feedback
+
+**Can we replace lost energy without accidentally retuning the coil?** A push in time with a swing keeps it moving. A push at a different point in the cycle also changes the timing. RB02 mixes two differently timed copies of the coil signal to adjust both effects.
+
+The experiment is to change how fast the oscillation decays while keeping its frequency nearly fixed. If the frequency moves but the decay barely changes, the apparent gain may just be a tuning shift.
+
+::: {.twin-more}
+<details>
+<summary>How the feedback works</summary>
+
+A buffer feeds low-pass and high-pass paths. Two AD835 multipliers weight them, with selectable signs. A third estimates signal strength so the gain can fall as the oscillation grows. That compression could let one frequency persist after the starting tone disappears.
+
+The default layout leaves R10 open on RB02 and both return resistors off RB01. The first test measures the response with the loop open on a dummy load. Even 1 ns of delay adds about 2.44° of phase lag at 6.78 MHz. [Phase delay in inductive power transfer](https://backend.orbit.dtu.dk/ws/portalfiles/portal/416020855/hkkr_Compensating_Propagation_Delay_in_PT-Symmetry-Based_Inductive_Power_Transfer_Systems_Control_Strategies_for_Misalignment-Tolerant_CC_and_CV_Operations.pdf) matters here.
+
+</details>
+:::
+:::
+:::
+
+::: {#rb03 .board .twin-board}
+@@rb03@@
+
+::: {.twin-copy}
+### RB03 · Trip and inhibit
+
+**What happens if the receiver disappears?** The receiver takes energy out of the source. Lose that load and the same feedback can become excessive. A separate pickup lets us ask whether the drive actually stops, even if the gain detector gives a misleading reading.
+
+RB03 also separates the starting tone from the feedback. That lets us ask which oscillation survives after the tone ends. A dummy-load test must first check for residual drive, missed faults and unintended restarts.
+
+::: {.twin-more}
+<details>
+<summary>What the timer can and cannot do</summary>
+
+The GUARD pickup, supply monitors and permit circuit can veto the run. The circuit is designed to mute both signal paths and switch off the gain rails. Its nominal **405 µs window starts at ARM**. A separate high-gain model gave an amplitude growth time of roughly 1 µs with the receiver absent. A burst timer alone cannot catch that fault.
+
+RB03 shares supply rails and a return with RB02. There is no qualified trip threshold, electronic overcurrent trip or external pump inhibit. Independent current limits and a separate hard disconnect remain necessary.
+
+</details>
+:::
+:::
+:::
+
+## Can the pair remember a starting tone? {#seed}
+
+In a simplified circuit simulation, the coils were 200 mm apart. A short tone started each run and ended at 20 µs. Feedback stayed on. We then counted cycles from 300 to 350 µs, long after the tone had stopped.
+
+@@seed@@
+
+Only the starting tone changed between those two runs. **With weaker feedback, both signals died away.** The result suggests a bench test. Repeat the two starts with the same gain, load and spacing, remove the tone and compare frequency and relative phase. If both runs settle to the same state after transients fade, the proposed memory effect fails that test.
+
+::: {.twin-more}
+<details>
+<summary>Model assumptions and replay files</summary>
+
+This ngspice model predates the A0 layout. It uses equivalent resonators with quality factors of 250 and 100, a 12.1 kΩ return, ideal multipliers and approximate amplifier bandwidths. The nominal feedback ratio falls from 2.65 to 2.00 in the control. Neither simulation includes a working trip circuit. The two timestep limits change the frequency estimates by less than 0.4 kHz.
+
+[Download the netlist, inputs, results and replay scripts](files/twin-model.zip) · [Read the methods](https://github.com/jonn26/remora/blob/main/simulations/twin/README.md)
+
+</details>
+:::
+
+## What changes with distance? {#spacing}
+
+In a [parity–time (PT) symmetric wireless power transfer experiment](https://web.stanford.edu/group/fan/publication/Assawarorrarit_Nature_546_387_2017.pdf), the source’s net gain balances the receiver’s loss. With matched resonances and strong enough coupling, the pair can choose between two operating frequencies. As the coils move apart, those frequencies can move together.
+
+This second model assumes perfectly matched coils and leaves out circuit delays. Its predictions differ slightly from the circuit simulation above. Try increasing the spacing, then switch the load on the receiver’s P1 pickup from **330 Ω to 50 Ω**. The heavier loading can remove the split across the entire range.
+
+```{=html}
+<figure class="twin-model" id="twin-model" data-sweep="@@sweep@@" hidden>
+<div class="eyebrow">Ideal two-mode model · 6.78 MHz</div>
+<div class="twin-inputs">
+<label for="distance">Centre spacing <output id="distance-value" for="distance">200 mm</output>
+<input id="distance" type="range" min="150" max="360" step="5" value="200"></label>
+<label for="load">Local P1 load
+<select id="load">@@loads@@</select></label>
+</div>
+<svg role="img" aria-labelledby="sweep-title sweep-desc" id="sweep-plot"></svg>
+<div class="twin-reading" role="status" aria-atomic="true">
+<strong id="prediction"></strong><span id="conditions"></span>
+</div>
+<figcaption id="sweep-caption"></figcaption>
+</figure>
+<script defer src="assets/twin.js"></script>
+```
+
+At **330 Ω**, the model puts the meeting point near **236 mm**. Positions at 200 and 275 mm would sample opposite sides. A 50 Ω instrument attached across the load would change the experiment. The [probe study](REM-SIM-001.html) shows why that matters.
+
+::: {.twin-more}
+<details>
+<summary>Where the curves come from</summary>
+
+This is a separate calculation from the starting-tone simulation. **k** measures magnetic coupling. The receiver's loaded quality factor **Q** tells us how slowly its energy decays. The model uses two identical five-turn winding paths, an isolated N1-B in Reference and a P1 MATCH loop at 37.5 mm. Each load assumes a fresh tuning adjustment.
+
+For weak inductive coupling, the coupling rate is approximately πf₀|k| and receiver amplitude loss is πf₀/Q. The ideal split solutions require **|k|Q > 1**. Their frequencies are **f₀ ± (f₀/2)√(k² − 1/Q²)**. For weaker coupling the gain can settle below the receiver loss and the model has a central solution at f₀. Cable pickup, mistuning and delay can change this picture.
+
+[Download the model inputs and code](files/twin-model.zip)
+
+</details>
+:::
+
+## What would make this useful? {#evidence}
+
+A battery-free sensor can go dark at one weak spot even if the link works beautifully everywhere else. Could the pair keep it running without someone having to retune the source?
+
+We would compare the **lowest power delivered to the load** over the same positions against a carefully tuned fixed-frequency source. Count all supply and control power too. A larger coil voltage alone says little about efficiency.
+
+Three comparisons would help explain any improvement.
+
+- **Passive versus active.** Two passive coils can already produce two peaks. A PT interpretation needs measured gain and loss, decay rates and relative phase. At an [exceptional point](https://www.nature.com/articles/s41467-024-53929-4), both complex frequencies and the corresponding mode shapes must merge.
+- **Fixed bias versus self-tuning.** Hold the receiver bias fixed in Frozen mode, then let the Passive detector set it. An advantage that survives with bias held fixed could come from the source alone.
+- **Both directions of travel.** Repeat the same positions in reverse order and record failed starts. If the result depends on where the pair started, a single sweep can hide the weakest case.
+
+::: {.twin-more}
+<details>
+<summary>Could the same hardware test other ideas?</summary>
+
+**Coherent perfect absorption.** With feedback removed, the pair could be a test fixture for [absorption controlled by the phase of two inputs](https://www.nature.com/articles/s42005-021-00782-2). That would take two phase-locked sources and calibrated measurements of both outgoing waves. The useful question is how much of the absorbed energy reaches the load and how much warms the coils.
+
+**Sum pumping and circulation.** The brief starting tone does not modulate the tuning capacitors. A sum-frequency pump would need a separate modulation path. A [magnet-free circulator using three modulated resonators](https://www.nature.com/articles/nphys3134) would also need a third resonator and coordinated modulation phases. A0 could supply a passive comparison for those experiments. It has no qualified pump interface.
+
+</details>
+:::
+
+[How the receiver tunes](theory.html) · [The limits of its tuning range](REM-SIM-003.html) · [Research roadmap](roadmap.html)
+
+## Fit and verification {#assembly}
+
+[Full 3D viewer](files/Twin.html) · [All three KiCad projects](files/twin.zip) · [Stack STEP](files/Stack.step) · [Station GLB](files/Twin.glb)
+
+```{=html}
+<iframe class="twin-view" loading="lazy" title="Interactive 3D assembly of the Remora twin" src="files/Twin.html"></iframe>
+```
+
+Choose **Exploded** to lift the blue feedback and red inhibit cards off the green carrier. RB01 replaces the N1-B on a second copy of the winding and frame. The cards plug into RB01 only.
+
+The 100 × 80 mm carrier matches the four mounting holes and both strap terminals in the original layout. The two 43 × 78 mm cards leave a 12 mm central lane. All 26 mating positions match by coordinate and net. The nominal 11.04 mm gap depends on connector seating. The closest modeled card part to a screw head is about 1.6 mm away.
 
 [Fit report](files/twin-fit.txt) · [Spacer STL](files/Spacer_11p04.stl) · [Mechanical guide](https://github.com/jonn26/remora/blob/main/mechanical/twin/README.md) · [Circuit details and test plan](https://github.com/jonn26/remora/blob/main/hardware/Twin.md)
 
-## Editable designs
+## Editable designs {#editable-designs}
 
-Each download includes a KiCad 9 project, local symbols, footprints, STEP envelopes, engineering BOM, placement table, schematic, full-scale layout and check reports. Print at actual size and verify the post pitch. The schematics use passive pin types for IC blocks. A manual review of signal directions and fault behavior is still required.
+Each [board download](#boards) includes a KiCad 9 project, local symbols, footprints, STEP envelopes, engineering BOM, placement table, schematic, full-scale layout and check reports. Print fit sheets at actual size and verify the post pitch. The IC symbols use passive pin types. Manual review of signal directions and fault behavior remains essential.

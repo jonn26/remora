@@ -1,4 +1,5 @@
 import json
+import shutil
 import sys
 import tempfile
 import unittest
@@ -94,6 +95,18 @@ class Pipeline(unittest.TestCase):
             self.assertEqual(key in json.dumps(search), include)
             self.assertNotIn(self.source["title"], json.dumps(search))
             sitebuild.exports(work, studies)
+            with zipfile.ZipFile(work / "files/twin-model.zip") as z:
+                for name in (
+                    "pair.cir",
+                    "seed.py",
+                    "seed.csv",
+                    "loads.csv",
+                    "spacing.csv",
+                    "sweep.py",
+                ):
+                    self.assertIn("simulations/twin/" + name, z.namelist())
+                self.assertIn("simulations/link/inputs/Coupling.csv", z.namelist())
+                self.assertNotIn(key, str(z.namelist()))
             self.assertEqual((work / "files" / (key + ".csv")).exists(), include)
             with zipfile.ZipFile(work / "files/research.zip") as z:
                 self.assertNotIn(key, str(z.namelist()))
@@ -131,6 +144,10 @@ class Pipeline(unittest.TestCase):
         (self.tmp / "experiments").mkdir()
         (self.tmp / "mechanical").mkdir()
         (self.tmp / "mechanical/Explore.html").touch()
+        inputs = self.tmp / "simulations/twin"
+        inputs.mkdir(parents=True)
+        for name in ("spacing.csv", "loads.csv", "seed.csv"):
+            shutil.copyfile(sitebuild.ROOT / "simulations/twin" / name, inputs / name)
         notes = self.tmp / "experiments" / f"{sid}.qmd"
         notes.write_text("Unreviewed conclusion")
         with patch.object(sitebuild, "ROOT", self.tmp):

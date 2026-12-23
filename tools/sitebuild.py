@@ -1,5 +1,6 @@
 """Render public records or a private review in a clean, disposable Quarto project."""
 
+import csv
 import datetime as dt
 import hashlib
 import itertools
@@ -68,18 +69,43 @@ TWIN = [
 ]
 
 
-def twin_links():
-    cards = []
+def twin_page():
+    body = (WEB / "twin.qmd").read_text()
     for folder, code, label in TWIN:
-        cards.append(
-            f'<section class="board"><a class="enlarge" href="files/{folder}.png" aria-label="Enlarge {code}">'
-            f'<img src="files/{folder}.png" alt="Top view of {code}"><span>Enlarge ↗</span></a>'
-            f"<h3>{code} · {label}</h3>"
+        links = (
+            f'<div class="twin-files"><a class="enlarge" href="files/{folder}.png" aria-label="Enlarge {code}">'
+            f'<img loading="lazy" src="files/{folder}.png" alt="{code} {label}, top view"><span>Enlarge ↗</span></a>'
             f'<a href="files/{folder}.zip">KiCad ↓</a><a href="files/{code}.step">STEP</a>'
             f'<a href="files/{folder}.pdf">Schematic</a><a href="files/{folder}-fit.pdf">1:1 fit</a>'
-            f'<a href="files/{folder}-bom.csv">BOM</a></section>'
+            f'<a href="files/{folder}-bom.csv">BOM</a></div>'
         )
-    return '<div class="boardgrid">' + "".join(cards) + "</div>"
+        body = body.replace(f"@@{folder}@@", raw(links))
+
+    def rows(name):
+        with (ROOT / "simulations/twin" / (name + ".csv")).open() as src:
+            return list(csv.DictReader(src))
+
+    sweep = [[int(r["centres_mm"]), float(r["abs_k"])] for r in rows("spacing")]
+    options = "".join(
+        f'<option value="{float(r["Q"])}"{" selected" if r["P1_ohm"] == "330" else ""}>'
+        f"{int(r['P1_ohm'])} Ω</option>"
+        for r in rows("loads")
+    )
+    runs = [
+        [
+            f"{float(r['seed_Hz']) / 1e6:.3f} MHz",
+            f"{float(r['source_Hz']) / 1e6:.3f} MHz",
+            f"{float(r['peak_B_V']) * 1000:.0f} mV",
+        ]
+        for r in rows("seed")
+        if r["gain"] == "2.65" and r["step_ns"] == "0.35"
+    ]
+    results = table(["Starting tone", "Later frequency", "Receiver peak"], runs)
+    return (
+        body.replace("@@sweep@@", json.dumps(sweep, allow_nan=False))
+        .replace("@@loads@@", options)
+        .replace("@@seed@@", raw(results))
+    )
 
 
 def read(path):
@@ -294,8 +320,6 @@ def exports(out, studies):
             f = ROOT / "datasets" / (r["id"] + ".csv")
             shutil.copyfile(f, d / f.name)
         else:
-            import csv
-
             with (d / (r["id"] + ".csv")).open("w", newline="") as file:
                 writer = csv.writer(file)
                 writer.writerow(["quantity", "last_value", "unit"])
@@ -305,6 +329,7 @@ def exports(out, studies):
         ["simulations", "datasets", "experiments", "bench"],
         approved,
     )
+    bundle(d / "twin-model.zip", ["simulations/twin", "simulations/link"], approved)
     bundle(d / "warning.zip", ["simulations/warning"], approved)
     for name in ("forecasts.csv", "stations.csv"):
         shutil.copyfile(ROOT / "simulations/warning" / name, d / name)
@@ -338,7 +363,12 @@ def generate(work, extra):
         r.get("id", r.get("slug")): r.get("image", "Detail.png")
         for r in studies + articles
     }
-    images.update(hardware="Assembly.png", theory="Detail.png", build="P1_mount.png")
+    images.update(
+        hardware="Assembly.png",
+        theory="Detail.png",
+        build="P1_mount.png",
+        twin="Twin_pair.png",
+    )
 
     def page(slug, title, section, kicker, lead, body, wide=False):
         if not re.fullmatch("[a-zA-Z0-9-]+", slug) or (work / (slug + ".qmd")).exists():
@@ -398,18 +428,19 @@ def generate(work, extra):
         "Design files · KiCad 9",
         "Five station boards and a separate pump adapter. Every layout is a prototype. Physical fit, operating limits and RF performance still need measurement.",
         raw(
-            '<p class="notice"><a href="twin.html">Explore the second helix and three A0 boards →</a> '
-            "Open the 3D model, fit checks and editable designs.</p>" + hardware()
+            '<p class="notice"><a href="twin.html">What can two helices do together? →</a> '
+            "Meet the three A0 boards and try changing the coil spacing and receiver load in the model.</p>"
+            + hardware()
         ),
         True,
     )
     page(
         "twin",
-        "A modular second helix",
+        "A second helix for Remora",
         "hardware",
-        "Design review · RB01 / RB02 / RB03",
-        "One passive carrier and two removable cards let the second station start as a linear reference and later test controlled feedback.",
-        (WEB / "twin.qmd").read_text() + raw(twin_links()),
+        "Twin station A0 · Design study · Unbuilt",
+        "Can two coils find a better frequency on their own? Three new boards would let us test whether wireless power stays steady as the receiver moves.",
+        twin_page(),
     )
     page(
         "notebook",

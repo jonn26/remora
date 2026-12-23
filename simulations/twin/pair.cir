@@ -1,0 +1,52 @@
+Remora two-resonator hypothesis, pre-layout model, no protection model
+LA hot a 2.860154375e-06
+RA a 0 0.40614
+CA hot 0 1.851577897879778e-10
+Rpar hot 0 184860.902728863
+LB far b 2.860154375e-06
+RB b 0 0.40614
+CB far 0 1.9265779064897304e-10
+Rload far 0 18276.240920373304
+Kpair LA LB -0.01673701185729443
+Ctop hot tap 10p
+Cbot tap 0 30p
+Rbias tap 0 1meg
+Ebuf x0 0 tap 0 4
+Rx x0 x 1k
+Cx x 0 1.5915494309189534e-12
+Elo xi 0 x 0 1
+Rlo xi low 232
+Clo low 0 101p
+Ehi xj 0 x 0 1
+Chi xj high 101p
+Rhi high 0 232
+Bsq raw 0 V=v(x)*v(x)
+Rp1 raw p1 1k
+Cp1 p1 0 1.5915494309189535e-10
+Eenv p2 0 p1 0 1
+Rms p2 ms 1k
+Cms ms 0 1.5915494309189535e-10
+Bcommon scalar 0 V=max(0,1-1*v(ms)/0.36)
+Bweights prod 0 V=scale*v(scalar)*(0.29280140762441353*v(low)+0.570932461274141*v(high))
+Rmul prod mul 1k
+Cmul mul 0 6.366197723675814e-13
+Esum sum 0 mul 0 6
+Rout sum out 1k
+Cout out 0 5.172535650486599e-12
+Ven gate 0 PWL(0 1 360u 1 360.02u 0 375u 0)
+Bmute drive 0 V=v(gate)*max(-2,min(2,v(out)))
+Cinj drive inj 4.7n
+Rinj inj hot 12100
+Vburst pulse 0 PWL(0 0 1u 1 19u 1 20u 0)
+.param seed_hz=6735000 scale=1
+Bseed 0 hot I=v(pulse)*0.5u*sin(2*pi*seed_hz*time)
+.options method=trap reltol=2e-6 abstol=1e-12 plotwinsize=0
+.save v(hot) v(far)
+.control
+set numdgt=10
+set wr_singlescale
+tran 0.35n 375u 295u 0.35n
+wrdata traces.dat v(hot) v(far)
+quit
+.endc
+.end

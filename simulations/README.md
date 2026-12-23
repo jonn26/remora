@@ -10,3 +10,5 @@ From the top of the research archive run `python3 -B simulations/replay.py`. Pyt
 The [exploratory warning study](warning/README.md) has its own replay with NumPy and SciPy. It uses an earlier receiver model.
 
 Developed against ngspice 42. Replay checks numerical consistency with shared model assumptions. Independent circuit measurements remain pending. No model input constitutes an operating instruction.
+
+See the [second helix study](twin/README.md) for the starting-tone comparison and the inputs to the interactive spacing model.

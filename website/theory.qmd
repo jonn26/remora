@@ -37,3 +37,9 @@ A wider resonant peak generally means a lower loaded quality factor, Q. In the m
 ## What would count as a win?
 
 Compare the minimum useful signal across the same field range, after giving the fixed receiver a fair trim. Hold the load, geometry and sensing path constant. Repeat in both directions and record failed starts. A change in bias is evidence that the detector responds. The question of improved reception needs the load measurement too.
+
+## What if the source can tune too?
+
+Two magnetically coupled coils can ring together in different ways. Change the distance and their preferred frequencies can move. If feedback at the source keeps one of those oscillations going, the source could track that change even with the receiver bias held fixed.
+
+The proposed [second helix](twin.html) would let us compare source feedback alone with source feedback and passive receiver tuning together. [Move the coils in the model](twin.html#spacing) to see how the load affects the predicted frequencies.

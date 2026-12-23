@@ -16,7 +16,9 @@ The [jump warning](warning.html) is on hold. The blind follow-up closed without 
 
 ## Second station · Review A0
 
-[Explore the twin assembly and three new board designs](twin.html). Verify the physical fit and passive range first. A broken-loop calibration and fault tests on a dummy must precede any gain experiment.
+[The three twin boards](twin.html#boards) would let us separate magnetic coupling, source feedback and receiver tuning. Check the fit, then use the passive pair to map loss and coupling. The [spacing model](twin.html#spacing) suggests two useful comparison positions.
+
+Before testing gain on the coils, verify shutdown on a dummy load and calibrate the open feedback loop. A later test would ask whether [two short starting tones](twin.html#seed) leave the pair oscillating at different frequencies.
 
 ## Later · Revisit the pump model
 
