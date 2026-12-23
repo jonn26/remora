@@ -1,5 +1,7 @@
 # Remora
 
+[Project website](https://jonn26.github.io/remora/) · [Lab notebook](https://jonn26.github.io/remora/notebook.html) · [Experimental results](https://jonn26.github.io/remora/experiments.html)
+
 **Can a receiver tune itself?** Remora is an experimental 6.78 MHz receiver for studying passive tuning, magnetic coupling and nonlinear resonance. A five-turn copper helix stays in place while the receiver switches among five circuit configurations.
 
 <img src="website/assets/Charged_station.png" alt="CAD view of the N2 stack, A5 pickup, copper helix and printed link" width="480">

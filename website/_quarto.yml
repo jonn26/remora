@@ -1,3 +1,4 @@
+repository: "https://github.com/jonn26/remora"
 project:
   type: website
   output-dir: _site

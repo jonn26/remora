@@ -239,4 +239,4 @@ website/assets/P1_mount.png
 website/assets/coil.svg
 website/assets/main.css
 website/assets/main.js
-website/assets/pilot.svg
+website/assets/pilot-echo.svg
