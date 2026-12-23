@@ -1,0 +1,5 @@
+#VRML V2.0 utf8
+# I1 visual fit estimate in 0.1 inch units
+Transform { translation 0.000000 0.000000 0.133858 children [ Shape { appearance Appearance { material Material { diffuseColor .09 .105 .125 } } geometry Box { size 1.003937 0.629921 0.228346 } } ] }
+Transform { translation -0.559055 0.000000 0.133858 children [ Shape { appearance Appearance { material Material { diffuseColor .72 .73 .74 } } geometry Box { size 0.141732 0.629921 0.244094 } } ] }
+Transform { translation 0.559055 0.000000 0.133858 children [ Shape { appearance Appearance { material Material { diffuseColor .72 .73 .74 } } geometry Box { size 0.141732 0.629921 0.244094 } } ] }

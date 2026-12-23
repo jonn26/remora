@@ -1,0 +1,19 @@
+Suppose a receiver returns to its starting voltage after a small disturbance. At the next drive setting the return takes a little longer. At the setting after that, longer still. Is the receiver about to switch suddenly to a different response?
+
+In an exploratory simulation of an earlier Remora receiver, the answer looked promising. Then we built a receiver model that could never make the jump.
+
+## A ruler made from recovery time
+
+For a simple fold, where two equilibrium branches meet, the square of the recovery rate approaches zero roughly in proportion to the remaining distance. That suggests a practical idea. Measure the rate at three successive settings, square the numbers and extend a line to zero. The intercept suggests where the branch might end.
+
+The development study supplied two opposite perturbations at each settled setting. In the ideal readings, all 36 approaches gave first forecasts within 1.57 mV of the simulated fold in induced drive. These were related sequences from nine known parameter sets. They gave us a way to develop the rule, with no independent test of how often it would cry wolf.
+
+## A counterexample with nowhere to jump
+
+The control has one stable state. Its recovery rate falls smoothly as the drive rises, but always remains positive. At 995 mV the same rule predicted a jump around 1000.26 mV. Nothing jumped.
+
+That changes the question. Can any affordable second observation separate a coming transition from an ordinary change in loss? A useful trial would hide both the location and existence of the transition, give the forecaster only past readings and count false alarms as carefully as successful warnings.
+
+This is an exploratory model note. The voltages describe the simulation. The prototype has no validated warning function.
+
+[Background on recovery-rate scaling](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004097) · [Research roadmap](roadmap.html)

@@ -1,0 +1,19 @@
+project:
+  type: website
+  output-dir: _site
+  render: ["*.qmd"]
+website:
+  title: Remora
+  search: false
+format:
+  html:
+    minimal: true
+    theme: none
+    template: frame.html
+    toc: false
+    anchor-sections: false
+    section-divs: false
+    link-external-icon: false
+    html-math-method: plain
+execute:
+  enabled: false

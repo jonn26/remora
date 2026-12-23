@@ -1,0 +1,1 @@
+{"id":"REM-SIM-001","kind":"Simulation","date":"2026-12-21","title":"Does the probe change the response?","summary":"With an ideal pump at the 20.5 V model point, the seeded oscillation grew with P1 open and decayed with a 50 Ω termination.","image":"Link_SMA.png","model":"link"}

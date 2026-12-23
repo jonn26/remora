@@ -1,0 +1,1 @@
+{"id":"REM-SIM-002","kind":"Simulation","date":"2026-12-20","title":"How quickly could the storage capacitor charge?","summary":"With 1 mA available at the rectifier, the illustrative A5 model predicts 2.88 V after 30 minutes and 3.48 V after an hour on 0.47 F.","image":"A5.png","model":"charge"}

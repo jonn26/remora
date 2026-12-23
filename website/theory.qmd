@@ -1,0 +1,25 @@
+A five-turn copper helix and a capacitor bank form a resonator. In a simple lumped model its frequency is **f₀ = 1 / (2π√LC)**. Changing the effective capacitance shifts the peak. The practical question is how much useful signal survives changes in coupling and loss.
+
+## Five configurations on one coil
+
+**Reference.** A fixed capacitor branch sets a baseline. The bridge and the parked circuit still load the coil.
+
+**Passive.** A rectifier develops a bias voltage from the received signal. That bias changes the capacitance of a silicon carbide diode pair. The circuit may help or hinder tuning depending on where it starts.
+
+**Assisted.** The upper A5 pickup contributes bias. This tests whether the passive circuit struggles to start in a weak field.
+
+**Frozen.** An external source holds the bias. It removes the slow feedback from the comparison. Junction capacitance can still vary over an RF cycle.
+
+**Direct.** A separate pair of diodes has a dedicated bias and pump path. This lets the circuit model explore how periodic changes in capacitance affect a seeded oscillation.
+
+[Relay state table](files/States.csv) · [Read the original question](why-remora.html)
+
+## What the instruments can change
+
+A wider resonant peak generally means a lower loaded quality factor, Q. In the model, Q is the peak frequency divided by the width between the two half-power points. The loop, cable and termination all contribute to this loaded measurement.
+
+[Follow the probe simulation](REM-SIM-001.html)
+
+## What would count as a win?
+
+Compare the minimum useful signal across the same field range, after giving the fixed receiver a fair trim. Hold the load, geometry and sensing path constant. Repeat in both directions and record failed starts. A change in bias is evidence that the detector responds. The question of improved reception needs the load measurement too.

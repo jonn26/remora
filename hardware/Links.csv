@@ -1,0 +1,17 @@
+Board,Ref,Fit,Value,Package,MPN,Notes
+P1 Probe,J1,Fit,SMA 132134,SMA_Amphenol_132134_Vertical,132134,Faces down after installation. Check the actual plug envelope.
+P1 Probe,C1,Fit,33 pF,RF_1111,111122K00330GQTAF9LM,All three equal. Mark PROBE. Measure and sort before installation.
+P1 Probe,C2,Fit,33 pF,RF_1111,111122K00330GQTAF9LM,All three equal. Mark PROBE. Measure and sort before installation.
+P1 Probe,C3,Fit,33 pF,RF_1111,111122K00330GQTAF9LM,All three equal. Mark PROBE. Measure and sort before installation.
+P1 Probe,L1,PCB,2 turns on PCB,P1_2T_D76_W6,,Printed. No wire. DC continuity across L1 is intentional.
+P1 Match,J1,Fit,SMA 132134,SMA_Amphenol_132134_Vertical,132134,Faces down after installation. Check the actual plug envelope.
+P1 Match,C1,Fit,330 pF,RF_1111,111126300331GQTAF9LM,All three equal. Mark MATCH. Measure and sort before installation.
+P1 Match,C2,Fit,330 pF,RF_1111,111126300331GQTAF9LM,All three equal. Mark MATCH. Measure and sort before installation.
+P1 Match,C3,Fit,330 pF,RF_1111,111126300331GQTAF9LM,All three equal. Mark MATCH. Measure and sort before installation.
+P1 Match,L1,PCB,2 turns on PCB,P1_2T_D76_W6,,Printed. No wire. DC continuity across L1 is intentional.
+W1 Reference,J1,Fit,SMA 132134,SMA_Amphenol_132134_Vertical,132134,Faces down after installation. Check the actual plug envelope.
+W1 Reference,J2,PCB,Loop A,Coil_2mm,,
+W1 Reference,J3,PCB,Loop B,Coil_2mm,,
+W1 Reference,C1,Fit,33 pF,RF_1111,111122K00330GQTAF9LM,All three equal. Mark REFERENCE. Measure and sort before installation.
+W1 Reference,C2,Fit,33 pF,RF_1111,111122K00330GQTAF9LM,All three equal. Mark REFERENCE. Measure and sort before installation.
+W1 Reference,C3,Fit,33 pF,RF_1111,111122K00330GQTAF9LM,All three equal. Mark REFERENCE. Measure and sort before installation.

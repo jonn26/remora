@@ -1,0 +1,12 @@
+[Unit]
+Description=Refresh the private Remora laboratory notebook
+ConditionPathExists=@ROOT@/tools/remora.py
+
+[Service]
+Type=oneshot
+WorkingDirectory=@ROOT@
+ExecStart=/usr/bin/python3 -B tools/remora.py refresh
+NoNewPrivileges=yes
+UMask=0077
+RestrictAddressFamilies=AF_UNIX
+TimeoutStartSec=180

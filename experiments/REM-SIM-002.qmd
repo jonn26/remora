@@ -1,0 +1,19 @@
+## Question
+
+What does the voltage trajectory look like if a rectifier can supply a known DC current? This study begins downstream of the RF pickup. It cannot tell us how much current the pickup will deliver in a real field.
+
+## Method
+
+The input has a 10 V compliance model. Two 1 kΩ resistors, two simplified 4.096 V shunts and a generic blocking diode feed the store. The main comparison uses an initially empty 0.47 F capacitor. The dark case starts at 3.6 V. The slow case changes both leakage and capacitance. The last row models a missing clamp and is solely a fault simulation.
+
+@@table@@
+
+## Interpretation
+
+The 1 mA and 3 mA cases diverge early and converge as the capacitor charges. Once the shunts conduct, extra available current does little to lift the storage voltage. Leakage and the actual capacitance then matter more to the time required.
+
+## Limits and next check
+
+The shunt models, blocking diode and rectified current are illustrative. A physical comparison would require measured capacitance and a matched dark run. The change in stored energy is half the capacitance times the change in squared voltage. That describes net storage, with no inference about incident RF power or efficiency.
+
+Run `python3 simulations/replay.py` from the research archive to check the seven ngspice cases.

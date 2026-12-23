@@ -1,0 +1,149 @@
+Ref,Value,Package,Population,Use,Specification,Pins
+RU3,CD74HC221,DIP-16_W7.62mm,Fit,Non-retriggerable. Second channel held reset,CD74HC221E,1 GND | 2 FIRE | 3 PERMIT | 4 IDLE | 5 None | 6 None | 7 None | 8 GND | 9 GND | 10 GND | 11 GND | 12 None | 13 WINDOW | 14 CX | 15 RC | 16 V33
+RU4,74HC573,SOIC-20W_7.5x12.8mm_P1.27mm,Fit,Transparent only in idle,"74HC573D,653",1 GND | 2 A0 | 3 A1 | 4 A2 | 5 A3 | 6 GND | 7 GND | 8 GND | 9 GND | 10 GND | 11 IDLE | 12 None | 13 None | 14 None | 15 None | 16 B3 | 17 B2 | 18 B1 | 19 B0 | 20 V33
+RU7,74HC238,SOIC-16_3.9x9.9mm_P1.27mm,Fit,Disabled by IDLE. Channels 0 and 15 unconnected.,"74HC238D,653",1 B0 | 2 B1 | 3 B2 | 4 B3 | 5 IDLE | 6 V33 | 7 Y7 | 8 GND | 9 Y6 | 10 Y5 | 11 Y4 | 12 Y3 | 13 Y2 | 14 Y1 | 15 None | 16 V33
+RU5,TBD62783APG,DIP-18_W7.62mm,Fit,High side DC source with clamps,TBD62783APG,1 Y1 | 2 Y2 | 3 Y3 | 4 Y4 | 5 Y5 | 6 Y6 | 7 Y7 | 8 GND | 9 V5 | 10 GND | 11 None | 12 SET3 | 13 RST2 | 14 SET2 | 15 RST1 | 16 SET1 | 17 RST0 | 18 SET0
+RU8,74HC238,SOIC-16_3.9x9.9mm_P1.27mm,Fit,Disabled by IDLE. Channels 0 and 15 unconnected.,"74HC238D,653",1 B0 | 2 B1 | 3 B2 | 4 IDLE | 5 GND | 6 B3 | 7 None | 8 GND | 9 Y14 | 10 Y13 | 11 Y12 | 12 Y11 | 13 Y10 | 14 Y9 | 15 Y8 | 16 V33
+RU6,TBD62783APG,DIP-18_W7.62mm,Fit,High side DC source with clamps,TBD62783APG,1 Y8 | 2 Y9 | 3 Y10 | 4 Y11 | 5 Y12 | 6 Y13 | 7 Y14 | 8 GND | 9 V5 | 10 GND | 11 None | 12 RST6 | 13 SET6 | 14 RST5 | 15 SET5 | 16 RST4 | 17 SET4 | 18 RST3
+RJ6,To R2 J6,CTRL_2x08,Fit,Underside SSQ through ESQ-108-14-T-D to R2. Both return pins must connect,SSQ-108-01-T-D,1 SET0 | 2 RST0 | 3 SET1 | 4 RST1 | 5 SET2 | 6 RST2 | 7 SET3 | 8 RST3 | 9 SET4 | 10 RST4 | 11 SET5 | 12 RST5 | 13 SET6 | 14 RST6 | 15 RETURN | 16 RETURN
+RJ2,COLD A,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Fit,Normally open independent cold proof. A and B must be isolated. Never inject voltage.,1729128,1 PROOF_A | 2 PWR_EN
+RJ3,COLD B,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Fit,Normally open independent cold proof. A and B must be isolated. Never inject voltage.,1729128,1 SENSE_OUT | 2 PERMIT
+RC1,100 nF,C_1206_3216Metric,Fit,,C1206C104K5RACTU,1 V5 | 2 GND
+RC2,100 nF,C_1206_3216Metric,Fit,,C1206C104K5RACTU,1 V33 | 2 GND
+RC3,100 nF,C_1206_3216Metric,Fit,,C1206C104K5RACTU,1 V33 | 2 GND
+RC4,100 nF,C_1206_3216Metric,Fit,,C1206C104K5RACTU,1 V33 | 2 GND
+RC5,100 nF,C_1206_3216Metric,Fit,,C1206C104K5RACTU,1 V5 | 2 GND
+RC6,100 nF,C_1206_3216Metric,Fit,,C1206C104K5RACTU,1 V5 | 2 GND
+RC7,1 uF,C_1206_3216Metric,Fit,,C1206C105K5RACTU,1 V5 | 2 GND
+RC8,100 nF,C_1206_3216Metric,Fit,,C1206C104J5RACTU,1 RC | 2 CX
+RC9,1 uF,C_1206_3216Metric,Fit,,C1206C105K5RACTU,1 V5 | 2 GND
+RC10,10 nF,C_1206_3216Metric,Fit,,C1206C103K5RACTU,1 ADC_I | 2 GND
+RC11,10 nF,C_1206_3216Metric,Fit,,C1206C103K5RACTU,1 ADC_V | 2 GND
+RC12,100 nF,C_1206_3216Metric,Fit,,C1206C104K5RACTU,1 V33 | 2 GND
+RC13,100 nF,C_1206_3216Metric,Fit,,C1206C104K5RACTU,1 V33 | 2 GND
+RC14,10 nF,C_1206_3216Metric,Fit,,C1206C103K5RACTU,1 FIRE | 2 GND
+RR1,300 k,R_1206_3216Metric,Fit,,RC1206FR-07300KL,1 V33 | 2 RC
+RR2,10 k,R_1206_3216Metric,Fit,,RC1206FR-0710KL,1 FIRE | 2 GND
+RR3,10 k,R_1206_3216Metric,Fit,,RC1206FR-0710KL,1 PERMIT | 2 GND
+RR4,1 k,R_1206_3216Metric,Fit,,RC1206FR-071KL,1 ARM | 2 SENSE_OUT
+RR5,3.3 R,R_1206_3216Metric,Fit,,RC1206FR-073R3L,1 RETURN | 2 GND
+RR6,1 k,R_1206_3216Metric,Fit,,RC1206FR-071KL,1 RETURN | 2 ADC_I
+RR7,10 k,R_1206_3216Metric,Fit,,RC1206FR-0710KL,1 V5 | 2 ADC_V
+RR8,10 k,R_1206_3216Metric,Fit,,RC1206FR-0710KL,1 ADC_V | 2 GND
+RR9,2 k,R_1206_3216Metric,Fit,,RC1206FR-072KL,1 WINDOW | 2 LIT
+RR10,10 k,R_1206_3216Metric,Fit,,RC1206FR-0710KL,1 ARM | 2 GND
+RR11,1 k,R_1206_3216Metric,Fit,,RC1206FR-071KL,1 TRIGGER | 2 FIRE
+RR12,10 k,R_1206_3216Metric,Fit,,RC1206FR-0710KL,1 A0 | 2 GND
+RR13,10 k,R_1206_3216Metric,Fit,,RC1206FR-0710KL,1 A1 | 2 GND
+RR14,10 k,R_1206_3216Metric,Fit,,RC1206FR-0710KL,1 A2 | 2 GND
+RR15,10 k,R_1206_3216Metric,Fit,,RC1206FR-0710KL,1 A3 | 2 GND
+RD2,PULSE,LED_1206_3216Metric,Fit,,APT3216LSECK/J3-PRV,2 LIT | 1 GND
+RTP1,GND,Lead_D1.3mm,PCB,,Bare pad,1 GND
+RTP2,WINDOW,Lead_D1.3mm,PCB,,Bare pad,1 WINDOW
+RTP3,RETURN,Lead_D1.3mm,PCB,,Bare pad,1 RETURN
+RTP4,V33,Lead_D1.3mm,PCB,,Bare pad,1 V33
+RU1,MCP120-450D,TO-92_MCP120_P1.65_D1.00,Fit,D pinout. Face the silk flat. Form pins 1 and 3 outward by 0.38 mm each. Keep pin 2 straight.,MCP120-450DI/TO,1 PERMIT | 2 V5 | 3 GND
+RC15,10 uF,C_1206_3216Metric,Fit,,CC1206KKX7R8BB106,1 V5 | 2 GND
+RC16,10 uF,C_1206_3216Metric,Fit,,CC1206KKX7R8BB106,1 V5 | 2 GND
+RU2,LDO 3.3 V,SOT-23-5,Fit,,TPS7A0233DBVR,1 V5 | 2 GND | 3 V5 | 4 None | 5 V33
+RU9,ADS7128,VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm,Fit,Exposed pad 17. ADDR open at POR for 0x10. AIN0..3 become push-pull address outputs only after readback checks.,ADS7128IRTER,1 A2 | 2 A3 | 3 PERMIT | 4 WINDOW | 5 ADC_I | 6 ADC_V | 7 V33 | 8 DECAP | 9 GND | 10 V33 | 11 None | 12 None | 13 SCL5 | 14 SDA5 | 15 A0 | 16 A1 | 17 GND
+RU10,ISO1640,SOIC-8_3.9x4.9mm_P1.27mm,Fit,I2C. Relay side 1 is at 3.3 V. Nordic side 2 runs at 2.5 V only during configuration.,ISO1640BDR,1 V33 | 2 SDA5 | 3 SCL5 | 4 GND | 5 LOG_N | 6 LSCL | 7 LSDA | 8 VLINK
+RU11,ISO7720F,SOIC-8_3.9x4.9mm_P1.27mm,Fit,F suffix required for default low. Dedicated non-I2C ARM and FIRE.,ISO7720FD,1 VLINK | 2 LARM | 3 LPULSE | 4 LOG_N | 5 GND | 6 TRIGGER | 7 ARM | 8 V33
+RC17,1 uF,C_1206_3216Metric,Fit,,"X7R, 16 V",1 V33 | 2 GND
+RC18,1 uF,C_1206_3216Metric,Fit,,"X7R, 16 V",1 V33 | 2 GND
+RC19,1 uF,C_1206_3216Metric,Fit,,"X7R, 16 V",1 DECAP | 2 GND
+RC20,1 uF,C_1206_3216Metric,Fit,,"X7R, 16 V",1 V33 | 2 GND
+RC21,100 nF,C_1206_3216Metric,Fit,,"X7R, 16 V",1 V33 | 2 GND
+RC22,100 nF,C_1206_3216Metric,Fit,,"X7R, 16 V",1 VLINK | 2 LOG_N
+RC23,100 nF,C_1206_3216Metric,Fit,,"X7R, 16 V",1 V33 | 2 GND
+RC24,100 nF,C_1206_3216Metric,Fit,,"X7R, 16 V",1 VLINK | 2 LOG_N
+RR16,4.7 k,R_1206_3216Metric,Fit,,RC1206FR-074K7L,1 SDA5 | 2 V33
+RR17,4.7 k,R_1206_3216Metric,Fit,,RC1206FR-074K7L,1 SCL5 | 2 V33
+RR18,4.7 k,R_1206_3216Metric,Fit,,RC1206FR-074K7L,1 LSDA | 2 VLINK
+RR19,4.7 k,R_1206_3216Metric,Fit,,RC1206FR-074K7L,1 LSCL | 2 VLINK
+RR20,47 k,R_1206_3216Metric,Fit,,RC1206FR-0747KL,1 LPULSE | 2 LOG_N
+RR21,47 k,R_1206_3216Metric,Fit,,RC1206FR-0747KL,1 LARM | 2 LOG_N
+RU12,TPS2553-1,SOT-23-6,Fit,Active-high latch-off. 82 k limit. PWR_EN via dry proof A. No automatic retries.,TPS2553DBVT-1,1 BAT | 2 LOG_N | 3 PWR_EN | 4 FAULT_N | 5 ILIM | 6 PRI
+RU13,SN6505B-Q1,SOT-23-6,Fit,Use the B variant. Internal clock. Disabled by removing primary power.,SN6505BQDBVRQ1,1 P_RIGHT | 2 PRI | 3 P_LEFT | 4 LOG_N | 5 PRI | 6 LOG_N
+RT1,WE-PPTI 1 to 2,WE_750313626,Fit,"Check current revision, CT pins 2 and 5. No connection between primary and secondary returns.",750313626,1 P_LEFT | 2 PRI | 3 P_RIGHT | 4 S_RIGHT | 5 GND | 6 S_LEFT
+RU14,TPS7A24 5 V,SOT-23-5,Fit,Isolated 5 V relay supply. Do not backfeed the output.,TPS7A2450DBVR,1 VRAW | 2 GND | 3 VRAW | 4 None | 5 V5
+RD3,SS14,D_SMA,Fit,Full-wave Schottky. Cathode 1 to VRAW.,SS14-E3/61T,2 S_LEFT | 1 VRAW
+RD4,SS14,D_SMA,Fit,Full-wave Schottky. Cathode 1 to VRAW.,SS14-E3/61T,2 S_RIGHT | 1 VRAW
+RR22,1 k,R_1206_3216Metric,Fit,,1% 1206 0.25 W,1 PWR_REQ | 2 PROOF_A
+RR23,22 k,R_1206_3216Metric,Fit,,1% 1206 0.25 W,1 PWR_EN | 2 LOG_N
+RR24,82 k,R_1206_3216Metric,Fit,,1% 1206 0.25 W,1 ILIM | 2 LOG_N
+RR25,2.2 k,R_1206_3216Metric,Fit,,1% 1206 0.25 W,1 PRI | 2 LOG_N
+RR26,2.2 k,R_1206_3216Metric,Fit,,1% 1206 0.25 W,1 VRAW | 2 GND
+RR27,2.2 k,R_1206_3216Metric,Fit,,1% 1206 0.25 W,1 V5 | 2 GND
+RC25,100 nF,C_1206_3216Metric,Fit,,"X7R, 25 V. Verify biased capacitance",1 BAT | 2 LOG_N
+RC26,4.7 uF,C_1206_3216Metric,Fit,,"X7R, 25 V. Verify biased capacitance",1 BAT | 2 LOG_N
+RC27,10 uF,C_1206_3216Metric,Fit,,"X7R, 25 V. Verify biased capacitance",1 PRI | 2 LOG_N
+RC28,100 nF,C_1206_3216Metric,Fit,,"X7R, 25 V. Verify biased capacitance",1 PRI | 2 LOG_N
+RC29,4.7 uF,C_1206_3216Metric,Fit,,"X7R, 25 V. Verify biased capacitance",1 VRAW | 2 GND
+RC30,1 uF,C_1206_3216Metric,Fit,,"X7R, 25 V. Verify biased capacitance",1 V5 | 2 GND
+RTP5,LOG_N,Lead_D1.3mm,PCB,,Bare pad,1 LOG_N
+RTP6,PRI,Lead_D1.3mm,PCB,,Bare pad,1 PRI
+RTP7,VRAW,Lead_D1.3mm,PCB,,Bare pad,1 VRAW
+RTP8,V5,Lead_D1.3mm,PCB,,Bare pad,1 V5
+RTP9,GND,Lead_D1.3mm,PCB,,Bare pad,1 GND
+RD5,SS14,D_SMA,Fit,Bypass U14 on rail decay. Verify reverse differential under shutdown and short tests.,SS14-E3/61T,2 V5 | 1 VRAW
+NU1,BM15C / nRF54L15,BM15C_LGA45,Fit,"Use internal LFRC for pilot. Verify RF keepout, programming, LF drift and package revision.",Fanstel BM15C v1.00 pin table,A1 LOG_N | A3 LSDA | A9 LOG_N | B1 LOG_N | B2 LSCL | B3 LARM | B4 LPULSE | B5 LINK_ON | B6 PWR_REQ | B7 LOG_N | B8 V25 | B9 LOG_N | C8 V25 | C9 None | D1 LOG_N | D8 None | D9 None | E1 LOG_N | E8 None | E9 AI_CAP | F1 LOG_N | F8 AI_SYS | F9 AI_RX | G2 NRST | G8 FAULT_N | G9 None | H2 None | H8 LOG_N | H9 None | J2 None | J3 SWDIO | J4 None | J5 None | J6 None | J7 SDO | J8 SDI | J9 SCLK | K2 None | K3 SWCLK | K4 None | K5 None | K6 None | K7 None | K8 DRDY_N | K9 CS_N
+NJ1,RX pair,JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,Fit,One pair only. TP7/4 or TP8/6 on receiver.,Keyed tap input,1 TAP | 2 LOG_N
+NJ2,BAT ONLY,JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,Fit,Protected 1S 500 mAh battery only. Verify polarity and pack protection. Charge battery off assembly only.,"JST PH 2, check actual polarity",1 BAT | 2 LOG_N
+NJ3,HARVEST,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,Fit,"A5 J4 only, cavity 2 empty. No battery connection.","XH-B3B, cavity 2 unused",1 H_IN | 2 None | 3 LOG_N
+NJ4,SYS SELECT,PinHeader_1x03_P2.54mm_Vertical,Fit,"Only one shunt. 1-2 battery, 2-3 capacitor logging after removing battery. Change with all power removed.",1x03 with one insulated shorting socket,1 BAT | 2 SYS | 3 CAP
+NJ5,SWD,PinHeader_1x05_P2.54mm_Vertical,Fit,,"Off-fixture only, VTref is sense only",1 V25 | 2 LOG_N | 3 SWCLK | 4 SWDIO | 5 NRST
+NU2,TPS3839K33,SOT-23,Fit,2.93 V nominal. Do not rely on small hysteresis for automatic cold-start.,TPS3839K33DBZR,1 LOG_N | 2 RUN | 3 SYS
+NU3,TPS7A02 2.5 V,SOT-23-5,Fit,,TPS7A0225PDBVR,1 SYS | 2 LOG_N | 3 RUN | 4 None | 5 V25
+NU4,TPS22919,SOT-363_SC-70-6,Fit,Output discharge. Keep link GPIO low or high-Z with pulls off before opening.,TPS22919DCKR,1 V25 | 2 LOG_N | 3 LINK_ON | 4 None | 5 VLINK | 6 VLINK
+NU5,TMUX1511,TSSOP-14_4.4x5mm_P0.65mm,Fit,Disconnect divider taps when unpowered. Check input leakage and brownout before attachment.,TMUX1511PWR,1 V25 | 2 CAP_D | 3 CAP_I | 4 V25 | 5 SYS_D | 6 SYS_I | 7 LOG_N | 8 TAP_I | 9 TAP_D | 10 V25 | 11 LOG_N | 12 LOG_N | 13 LOG_N | 14 V25
+NU6,LPV821,SOT-23-5,Fit,Follower with isolated ADC reservoir. Characterize settling at selected sample rate.,LPV821DBVR,1 CAP_B | 2 LOG_N | 3 CAP_I | 4 CAP_B | 5 V25
+NR6,1 k,R_1206_3216Metric,Fit,,1%,1 CAP_B | 2 AI_CAP
+NC6,1 nF,C_1206_3216Metric,Fit,,C0G 16 V,1 AI_CAP | 2 LOG_N
+NU7,LPV821,SOT-23-5,Fit,Follower with isolated ADC reservoir. Characterize settling at selected sample rate.,LPV821DBVR,1 SYS_B | 2 LOG_N | 3 SYS_I | 4 SYS_B | 5 V25
+NR7,1 k,R_1206_3216Metric,Fit,,1%,1 SYS_B | 2 AI_SYS
+NC7,1 nF,C_1206_3216Metric,Fit,,C0G 16 V,1 AI_SYS | 2 LOG_N
+NU8,LPV821,SOT-23-5,Fit,Follower with isolated ADC reservoir. Characterize settling at selected sample rate.,LPV821DBVR,1 TAP_B | 2 LOG_N | 3 TAP_I | 4 TAP_B | 5 V25
+NR8,1 k,R_1206_3216Metric,Fit,,1%,1 TAP_B | 2 AI_RX
+NC8,1 nF,C_1206_3216Metric,Fit,,C0G 16 V,1 AI_RX | 2 LOG_N
+NR10,330 k,R_1206_3216Metric,Fit,,0.1% 25 ppm per K,1 CAP | 2 CAP_H
+NR11,330 k,R_1206_3216Metric,Fit,,0.1% 25 ppm per K,1 CAP_H | 2 CAP_D
+NR12,330 k,R_1206_3216Metric,Fit,,0.1% 25 ppm per K,1 CAP_D | 2 LOG_N
+NC10,10 nF,C_1206_3216Metric,Fit,,C0G 16 V,1 CAP_D | 2 LOG_N
+NR13,330 k,R_1206_3216Metric,Fit,,0.1% 25 ppm per K,1 SYS | 2 SYS_H
+NR14,330 k,R_1206_3216Metric,Fit,,0.1% 25 ppm per K,1 SYS_H | 2 SYS_D
+NR15,330 k,R_1206_3216Metric,Fit,,0.1% 25 ppm per K,1 SYS_D | 2 LOG_N
+NC11,10 nF,C_1206_3216Metric,Fit,,C0G 16 V,1 SYS_D | 2 LOG_N
+NR1,10 k,R_1206_3216Metric,Fit,,1%,1 TAP | 2 TAP_D
+NC1,100 pF,C_1206_3216Metric,Fit,,C0G 50 V,1 TAP_D | 2 LOG_N
+NR2,100 k,R_1206_3216Metric,Fit,,1%,1 LINK_ON | 2 LOG_N
+NR3,100 k,R_1206_3216Metric,Fit,,1%,1 NRST | 2 V25
+NC20,1 uF,C_1206_3216Metric,Fit,,X7R 16 V,1 SYS | 2 LOG_N
+NC21,4.7 uF,C_1206_3216Metric,Fit,,X7R 16 V,1 V25 | 2 LOG_N
+NC22,100 nF,C_1206_3216Metric,Fit,,X7R 16 V,1 V25 | 2 LOG_N
+NC23,100 nF,C_1206_3216Metric,Fit,,X7R 16 V,1 V25 | 2 LOG_N
+NC24,1 uF,C_1206_3216Metric,Fit,,X7R 16 V,1 VLINK | 2 LOG_N
+NC25,100 nF,C_1206_3216Metric,Fit,,X7R 16 V,1 V25 | 2 LOG_N
+NC26,100 nF,C_1206_3216Metric,Fit,,X7R 16 V,1 V25 | 2 LOG_N
+NC27,100 nF,C_1206_3216Metric,Fit,,X7R 16 V,1 V25 | 2 LOG_N
+NC28,100 nF,C_1206_3216Metric,Fit,,X7R 16 V,1 V25 | 2 LOG_N
+NC29,10 uF,C_1206_3216Metric,Fit,,X7R 16 V,1 V25 | 2 LOG_N
+NC30,1 uF,C_1206_3216Metric,Fit,,X7R 16 V,1 V25 | 2 LOG_N
+NC31,100 nF,C_1206_3216Metric,Fit,,X7R 16 V,1 SYS | 2 LOG_N
+NC2,0.47 F   5.4 V,CHT_TW_P11.5,Fit,Polar 5.4 V storage only. Observe rated voltage and polarity.,CDA CHT-5R4L474R-TW,1 CAP | 2 LOG_N
+NTP1,CAP,Lead_D1.3mm,PCB,,Kelvin pad,1 CAP
+NTP2,SYS,Lead_D1.3mm,PCB,,Kelvin pad,1 SYS
+NTP3,LOG_N,Lead_D1.3mm,PCB,,Kelvin pad,1 LOG_N
+NTP4,V25,Lead_D1.3mm,PCB,,Kelvin pad,1 V25
+NU9,DNP ADS1220,TSSOP-16_4.4x5mm_P0.65mm,DNP,"Optional slow precision comparison. Internal 2.048 V reference, gain one, PGA bypass. Leave out by default.",ADS1220IPWR,1 SCLK | 2 CS_N | 3 LOG_N | 4 LOG_N | 5 LOG_N | 6 None | 7 AI_RX | 8 None | 9 None | 10 AI_SYS | 11 AI_CAP | 12 V25 | 13 V25 | 14 DRDY_N | 15 SDO | 16 SDI
+NR20,100 k,R_1206_3216Metric,Fit,,1%,1 SCLK | 2 LOG_N
+NR21,100 k,R_1206_3216Metric,Fit,,1%,1 SDI | 2 LOG_N
+NR22,100 k,R_1206_3216Metric,Fit,,1%,1 CS_N | 2 V25
+NC32,100 nF,C_1206_3216Metric,Fit,,X7R 16 V,1 V25 | 2 LOG_N
+NC33,100 nF,C_1206_3216Metric,Fit,,X7R 16 V,1 V25 | 2 LOG_N
+NR24,100 k,R_1206_3216Metric,Fit,,1%,1 PWR_REQ | 2 LOG_N
+NR25,47 k,R_1206_3216Metric,Fit,,1%,1 FAULT_N | 2 VLINK
+NC34,100 nF,C_1206_3216Metric,Fit,,X7R 16 V,1 BAT | 2 LOG_N
+NR30,1 k,R_1206_3216Metric,Fit,Limit charge and fault current,RC1206FR-071KL,1 H_IN | 2 H_LIMIT
+NU10,LM4040 4.096 V,SOT-23,Fit,Shunt on input side of blocking diode,LM4040C41IDBZR,1 H_LIMIT | 2 LOG_N | 3 LOG_N
+ND1,BAV21HWFQ-7,D_SOD-123F,Fit,"Band to storage, blocks reverse current into input",BAV21HWFQ-7,2 H_LIMIT | 1 CAP

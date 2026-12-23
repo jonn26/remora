@@ -1,0 +1,16 @@
+{
+  "stage":"Prototype design",
+  "status":"Bench validation pending",
+  "notes":[
+    {"date":"2026-12-22","kind":"Analysis","title":"A warning can ring without a jump","summary":"In a reduced model, slower bias recovery preceded a sudden change in response. A smooth control with only one stable state triggered the same warning. The next test needs to hide which simulated receivers can jump.","target":"warning"},
+    {"date":"2026-12-22","kind":"Design","title":"Six boards pass the design checks","summary":"The review set pairs N1-B with the revised N2 controller, printed P1, A5 pickup and wire reference. All six boards, including the separate I1 adapter, passed KiCad 9.0.9 ERC, DRC and schematic parity checks. Physical fit and RF behaviour remain open.","target":"hardware"},
+    {"date":"2026-12-21","kind":"Design","title":"Test the tray before printing the stack","summary":"A small screw-boss sample and a trial battery tray let us check the tapped holes before committing to a full print. The trial version still needs a physical fit check.","target":"build"},
+    {"date":"2026-12-20","kind":"Design","title":"More room for the supervisor leads","summary":"The revised N2 board uses 1.00 mm holes on 1.65 mm centres for RU1. The two outer leads need a small offset. The controller drawing shows the revised footprint.","target":"hardware"},
+    {"date":"2026-12-20","kind":"Design","title":"A printed loop inside the helix","summary":"The P1 design cleared all 27 sampled heights in CAD. The closest modelled gap to the return strap was 4.0 mm. A wire loop stays in the design as a reference.","target":"hardware"}
+  ],
+  "articles":[
+    {"date":"2026-12-22","slug":"warning","title":"Can a receiver warn us before it jumps?","summary":"A model gave an early warning. Then a second model gave the same warning for a jump that could never happen.","image":"A5.png"},
+    {"date":"2026-12-21","slug":"probe","title":"The probe is part of the circuit","summary":"A cable can change the answer to the question it was supposed to help us ask. Here is how we caught that in simulation.","image":"Link_SMA.png"},
+    {"date":"2026-12-20","slug":"why-remora","title":"One coil, five ways to ask a question","summary":"A receiver that changes its tuning is interesting. Can it deliver a more useful signal than a carefully adjusted fixed receiver?","image":"Assembly.png"}
+  ]
+}

@@ -1,0 +1,44 @@
+I1 linear pump test. AC source represents 10 W incident from 50 ohms. RMS convention.
+Vsrc src 0 DC 0 AC 44.72135955
+Rgen src in 50
+Cin in 0 2p
+Lmount in rt 20n
+R1 rt 0 50
+R2 in s1 150
+R3 s1 s2 150
+R4 s2 s3 150
+R5 s3 tap 150
+R6 tap 0 169
+R7 tap 0 169
+C1 tap pri 10n
+Rloss pri internal 6.708032883120008
+Ranchor2 internal 0 1G
+Fpri internal 0 Vmon 1
+Esec sec dr internal 0 1
+Vmon sec lead 0
+Ranchor dr 0 1T
+Llead lead pump 60n
+Clead pump dr 5p
+Rrx3 pump blk 47
+Crx3 blk mid 10n
+Rrx5 mid dr 2.2Meg
+Rrx4 mid dr 100k
+Cd3 mid da 84p
+Cd4 mid db 84p
+Crx1 da dr 68p
+Crx2 db dr 68p
+Rrx13 da dr 1Meg
+Rrx14 db dr 1Meg
+* Symmetric common pump excitation. No independent differential excitation.
+Rtank da db 3000
+.control
+set numdgt=12
+ac lin 1 13.56Meg 13.56Meg
+let measured=mag(v(mid)-v(dr))
+let junction=mag(v(mid)-v(da))
+let rwatts=mag(v(pump)-v(blk))^2/47
+let term=mag(v(rt))^2/50
+wrdata spice.dat measured junction rwatts term
+quit
+.endc
+.end

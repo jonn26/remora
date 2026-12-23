@@ -1,0 +1,21 @@
+## Question
+
+Can the load presented by the P1 PROBE reverse the direction of a small oscillation's amplitude change? The comparison holds the nominal source setting and receiver bias fixed. The pump follows twice each configuration's own resonant frequency.
+
+## Method
+
+The N1-B circuit model uses the Direct topology, middle relay parasitics, 0.12 Ω assumed diode series resistance and a 0.1 µA peak seed for 8 µs. P1 sits at a model height of 37.5 mm. Its 76 mm winding uses nominal 70 µm copper. The ideal and I1 pump paths use the same 5 V peak Thévenin source. These are simulation inputs only.
+
+Half the peak-to-peak HOT voltage gives the plotted amplitude. Each time labels the start of a 3 µs window. The ratio below divides the final amplitude by the first. Values above one indicate growth during those 50 µs.
+
+@@table@@
+
+## Interpretation
+
+An open P1 still perturbs the resonator. Terminating it lowers the loaded Q further. In the 20.5 V ideal-path cases, the amplitude ratio falls from 5.18 without the loop to 0.52 with the terminated port. Replacing the ideal pump with I1 also produces decay with the loop absent. The 10 V comparison shows why the port alone cannot predict the outcome.
+
+## Limits and next check
+
+The model omits common-mode transformer capacitance and residual open-port capacitance. A transient trend establishes neither sustained oscillation nor delivered power. The next comparison is a low-level measurement of resonance and loaded Q at the three probe conditions, before considering any pump experiment.
+
+See [the journal discussion](probe.html) or run `python3 simulations/replay.py` from the extracted research archive with ngspice installed.

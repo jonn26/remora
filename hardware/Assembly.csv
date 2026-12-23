@@ -1,0 +1,300 @@
+Board,Ref,Fit,Value,Package,MPN,Notes
+Receiver,TP11,PCB,Upper lug,Lug_M3,,
+Receiver,TP13,PCB,Lower lug,Lug_M3,,
+Receiver,C41,Fit,100 pF,RF_1111,111121K00101FQTAF9LM,
+Receiver,C42,Fit,100 pF,RF_1111,111121K00101FQTAF9LM,
+Receiver,C43,Fit,100 pF,RF_1111,111121K00101FQTAF9LM,
+Receiver,C51,Fit,100 pF,RF_1111,111121K00101FQTAF9LM,
+Receiver,C52,Fit,100 pF,RF_1111,111121K00101FQTAF9LM,
+Receiver,C53,Fit,100 pF,RF_1111,111121K00101FQTAF9LM,
+Receiver,C61,Fit,100 pF,RF_1111,111121K00101FQTAF9LM,
+Receiver,C62,Fit,100 pF,RF_1111,111121K00101FQTAF9LM,
+Receiver,C63,Fit,100 pF,RF_1111,111121K00101FQTAF9LM,
+Receiver,C71,Fit,8.2 pF,RF_1111,111122K08P20BQTAF9LM,
+Receiver,C72,Fit,8.2 pF,RF_1111,111122K08P20BQTAF9LM,
+Receiver,C73,Fit,8.2 pF,RF_1111,111122K08P20BQTAF9LM,
+Receiver,C21,Fit,120 pF,RF_1111,111121K00121GQTAF9LM,
+Receiver,C22,Fit,120 pF,RF_1111,111121K00121GQTAF9LM,
+Receiver,C23,Fit,120 pF,RF_1111,111121K00121GQTAF9LM,
+Receiver,C31,Fit,120 pF,RF_1111,111121K00121GQTAF9LM,
+Receiver,C32,Fit,120 pF,RF_1111,111121K00121GQTAF9LM,
+Receiver,C33,Fit,120 pF,RF_1111,111121K00121GQTAF9LM,
+Receiver,C24,Fit,180 pF,RF_1111,111121K00181FQTAF9LM,
+Receiver,C34,Fit,180 pF,RF_1111,111121K00181FQTAF9LM,
+Receiver,R22,Fit,100 k,R_1206_3216Metric,RC1206FR-07100KL,
+Receiver,C8,DNP,DNP TRIM,C_1206_3216Metric,,
+Receiver,C9,DNP,DNP TRIM,C_1206_3216Metric,,
+Receiver,C7,Fit,1 pF,C_1206_3216Metric,KGM31BCG2H1R0CT,
+Receiver,C5,Fit,6.8 pF,C_1206_3216Metric,C1206C689C2GACTU,
+Receiver,C6,Fit,120 pF,C_1206_3216Metric,C1206C121JBGACAUTO,
+Receiver,R11,Fit,0 R,R_1206_3216Metric,RC1206JR-070RL,
+Receiver,R8,Fit,4.42 k,R_1206_3216Metric,RC1206FR-074K42L,
+Receiver,D31,Fit,BAV21HWFQ,D_SOD-123F,BAV21HWFQ-7,
+Receiver,C4,Fit,10 nF,C_1206_3216Metric,C1206C103JAGACTU,
+Receiver,R9,Fit,2.10 M,R_1206_3216Metric,RS73F2BTTD2104B,
+Receiver,R6,Fit,47 k,R_1206_3216Metric,RC1206FR-0747KL,
+Receiver,D1,Fit,VS-4C05,SiC_TO220AC,VS-4C05ET12T-M3,
+Receiver,D2,Fit,VS-4C05,SiC_TO220AC,VS-4C05ET12T-M3,
+Receiver,R1,Fit,47 k,R_1206_3216Metric,RC1206FR-0747KL,
+Receiver,R2,Fit,47 k,R_1206_3216Metric,RC1206FR-0747KL,
+Receiver,J5,Fit,AUX,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,B2B-XH-A,
+Receiver,TP3,PCB,HOLD,Lead_D1.3mm,,
+Receiver,TP4,PCB,COLD,Lead_D1.3mm,,
+Receiver,J7,PCB,EXT,Lead_D1.3mm,,
+Receiver,R90,Fit,100 k,R_1206_3216Metric,RT1206BRD07100KL,
+Receiver,TP7,PCB,H/22,Lead_D1.3mm,,
+Receiver,R10,Fit,0 R,R_1206_3216Metric,RC1206JR-070RL,
+Receiver,R12,Fit,0 R,R_1206_3216Metric,RC1206JR-070RL,
+Receiver,D3,Fit,VS-4C05,SiC_TO220AC,VS-4C05ET12T-M3,
+Receiver,D4,Fit,VS-4C05,SiC_TO220AC,VS-4C05ET12T-M3,
+Receiver,C1,Fit,68 pF,C_1206_3216Metric,C1206C680JBGACTU,
+Receiver,C2,Fit,68 pF,C_1206_3216Metric,C1206C680JBGACTU,
+Receiver,R13,Fit,1 M,R_1206_3216Metric,RC1206FR-071ML,
+Receiver,R14,Fit,1 M,R_1206_3216Metric,RC1206FR-071ML,
+Receiver,R5,Fit,2.2 M,R_1206_3216Metric,RC1206FR-072M2L,
+Receiver,R4,Fit,100 k,R_1206_3216Metric,RC1206FR-07100KL,
+Receiver,J1,PCB,PUMP,Lead_D1.3mm,,
+Receiver,J2,PCB,DREF,Lead_D1.3mm,,
+Receiver,J3,PCB,BIAS,Lead_D1.3mm,,
+Receiver,J4,PCB,DREF,Lead_D1.3mm,,
+Receiver,TP1,PCB,DMID,Lead_D1.3mm,,
+Receiver,TP2,PCB,DREF,Lead_D1.3mm,,
+Receiver,R3,Fit,47 R,R_1206_3216Metric,RC1206FR-0747RL,
+Receiver,C3,Fit,10 nF,C_1206_3216Metric,C1206C103JAGACTU,
+Receiver,R20,Fit,2.2 R,R_2512_6332Metric,CRCW25122R20FKEGHP,
+Receiver,D21,Fit,TRS2E65F,TRS2E65F,"TRS2E65F,S1Q",
+Receiver,D22,Fit,TRS2E65F,TRS2E65F,"TRS2E65F,S1Q",
+Receiver,D23,Fit,TRS2E65F,TRS2E65F,"TRS2E65F,S1Q",
+Receiver,D24,Fit,TRS2E65F,TRS2E65F,"TRS2E65F,S1Q",
+Receiver,Z1,Fit,5KP12A,D_P600_R-6_P20.00mm_Horizontal,5KP12A,
+Receiver,C20,Fit,100 nF,C_2220_5750Metric,C5750NP02W104J280KA,
+Receiver,R21,Fit,95.3 k,R_1206_3216Metric,ERA-8AEB9532V,
+Receiver,R91,Fit,4.70 k,R_1206_3216Metric,RT1206BRD074K7L,
+Receiver,TP8,PCB,V x .047,Lead_D1.3mm,,
+Receiver,TP5,PCB,DC+,Lead_D1.3mm,,
+Receiver,TP6,PCB,DC-,Lead_D1.3mm,,
+Receiver,R30,Fit,4.7 k,R_1206_3216Metric,RC1206FR-074K7L,
+Receiver,D30,Fit,RED,LED_1206_3216Metric,APT3216LSECK/J3-PRV,
+Receiver,R40,Fit,1 k,R_1206_3216Metric,RC1206FR-071KL,
+Receiver,R41,Fit,1 k,R_1206_3216Metric,RC1206FR-071KL,
+Receiver,R42,Fit,1 k,R_1206_3216Metric,RC1206FR-071KL,
+Receiver,K0,Fit,TQ2-L2-5V,TQ2_L2,TQ2-L2-5V,
+Receiver,K1,Fit,TQ2-L2-5V,TQ2_L2,TQ2-L2-5V,
+Receiver,K2,Fit,TQ2-L2-5V,TQ2_L2,TQ2-L2-5V,
+Receiver,K3,Fit,TQ2-L2-5V,TQ2_L2,TQ2-L2-5V,
+Receiver,K4,Fit,TQ2-L2-5V,TQ2_L2,TQ2-L2-5V,
+Receiver,K5,Fit,TQ2-L2-5V,TQ2_L2,TQ2-L2-5V,
+Receiver,K6,Fit,TQ2-L2-5V,TQ2_L2,TQ2-L2-5V,
+Receiver,J6,Fit,PULSE 5V,CTRL_2x08,PEC08DAAN,
+P1 Probe,J1,Fit,SMA 132134,SMA_Amphenol_132134_Vertical,132134,Faces down after installation. Check the actual plug envelope.
+P1 Probe,C1,Fit,33 pF,RF_1111,111122K00330GQTAF9LM,All three equal. Mark PROBE. Measure and sort before installation.
+P1 Probe,C2,Fit,33 pF,RF_1111,111122K00330GQTAF9LM,All three equal. Mark PROBE. Measure and sort before installation.
+P1 Probe,C3,Fit,33 pF,RF_1111,111122K00330GQTAF9LM,All three equal. Mark PROBE. Measure and sort before installation.
+P1 Probe,L1,PCB,2 turns on PCB,P1_2T_D76_W6,,Printed. No wire. DC continuity across L1 is intentional.
+P1 Match,J1,Fit,SMA 132134,SMA_Amphenol_132134_Vertical,132134,Faces down after installation. Check the actual plug envelope.
+P1 Match,C1,Fit,330 pF,RF_1111,111126300331GQTAF9LM,All three equal. Mark MATCH. Measure and sort before installation.
+P1 Match,C2,Fit,330 pF,RF_1111,111126300331GQTAF9LM,All three equal. Mark MATCH. Measure and sort before installation.
+P1 Match,C3,Fit,330 pF,RF_1111,111126300331GQTAF9LM,All three equal. Mark MATCH. Measure and sort before installation.
+P1 Match,L1,PCB,2 turns on PCB,P1_2T_D76_W6,,Printed. No wire. DC continuity across L1 is intentional.
+W1 Reference,J1,Fit,SMA 132134,SMA_Amphenol_132134_Vertical,132134,Faces down after installation. Check the actual plug envelope.
+W1 Reference,J2,PCB,Loop A,Coil_2mm,,
+W1 Reference,J3,PCB,Loop B,Coil_2mm,,
+W1 Reference,C1,Fit,33 pF,RF_1111,111122K00330GQTAF9LM,All three equal. Mark REFERENCE. Measure and sort before installation.
+W1 Reference,C2,Fit,33 pF,RF_1111,111122K00330GQTAF9LM,All three equal. Mark REFERENCE. Measure and sort before installation.
+W1 Reference,C3,Fit,33 pF,RF_1111,111122K00330GQTAF9LM,All three equal. Mark REFERENCE. Measure and sort before installation.
+Controller,RU3,Fit,CD74HC221,DIP-16_W7.62mm,CD74HC221E,Non-retriggerable. Second channel held reset
+Controller,RU4,Fit,74HC573,SOIC-20W_7.5x12.8mm_P1.27mm,"74HC573D,653",Transparent only in idle
+Controller,RU7,Fit,74HC238,SOIC-16_3.9x9.9mm_P1.27mm,"74HC238D,653",Disabled by IDLE. Channels 0 and 15 unconnected.
+Controller,RU5,Fit,TBD62783APG,DIP-18_W7.62mm,TBD62783APG,High side DC source with clamps
+Controller,RU8,Fit,74HC238,SOIC-16_3.9x9.9mm_P1.27mm,"74HC238D,653",Disabled by IDLE. Channels 0 and 15 unconnected.
+Controller,RU6,Fit,TBD62783APG,DIP-18_W7.62mm,TBD62783APG,High side DC source with clamps
+Controller,RJ6,Fit,To R2 J6,CTRL_2x08,SSQ-108-01-T-D,Fit socket below. Check all positions before mating.
+Controller,RJ2,Fit,COLD A,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",1729128,Normally open independent cold proof. A and B must be isolated. Never inject voltage.
+Controller,RJ3,Fit,COLD B,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",1729128,Normally open independent cold proof. A and B must be isolated. Never inject voltage.
+Controller,RC1,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,RC2,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,RC3,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,RC4,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,RC5,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,RC6,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,RC7,Fit,1 uF,C_1206_3216Metric,C1206C105K5RACTU,
+Controller,RC8,Fit,100 nF,C_1206_3216Metric,C1206C104J5RACTU,
+Controller,RC9,Fit,1 uF,C_1206_3216Metric,C1206C105K5RACTU,
+Controller,RC10,Fit,10 nF,C_1206_3216Metric,C1206C103K5RACTU,
+Controller,RC11,Fit,10 nF,C_1206_3216Metric,C1206C103K5RACTU,
+Controller,RC12,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,RC13,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,RC14,Fit,10 nF,C_1206_3216Metric,C1206C103K5RACTU,
+Controller,RR1,Fit,300 k,R_1206_3216Metric,RC1206FR-07300KL,
+Controller,RR2,Fit,10 k,R_1206_3216Metric,RC1206FR-0710KL,
+Controller,RR3,Fit,10 k,R_1206_3216Metric,RC1206FR-0710KL,
+Controller,RR4,Fit,1 k,R_1206_3216Metric,RC1206FR-071KL,
+Controller,RR5,Fit,3.3 R,R_1206_3216Metric,RC1206FR-073R3L,
+Controller,RR6,Fit,1 k,R_1206_3216Metric,RC1206FR-071KL,
+Controller,RR7,Fit,10 k,R_1206_3216Metric,RC1206FR-0710KL,
+Controller,RR8,Fit,10 k,R_1206_3216Metric,RC1206FR-0710KL,
+Controller,RR9,Fit,2 k,R_1206_3216Metric,RC1206FR-072KL,
+Controller,RR10,Fit,10 k,R_1206_3216Metric,RC1206FR-0710KL,
+Controller,RR11,Fit,1 k,R_1206_3216Metric,RC1206FR-071KL,
+Controller,RR12,Fit,10 k,R_1206_3216Metric,RC1206FR-0710KL,
+Controller,RR13,Fit,10 k,R_1206_3216Metric,RC1206FR-0710KL,
+Controller,RR14,Fit,10 k,R_1206_3216Metric,RC1206FR-0710KL,
+Controller,RR15,Fit,10 k,R_1206_3216Metric,RC1206FR-0710KL,
+Controller,RD2,Fit,PULSE,LED_1206_3216Metric,APT3216LSECK/J3-PRV,
+Controller,RTP1,PCB,GND,Lead_D1.3mm,,
+Controller,RTP2,PCB,WINDOW,Lead_D1.3mm,,
+Controller,RTP3,PCB,RETURN,Lead_D1.3mm,,
+Controller,RTP4,PCB,V33,Lead_D1.3mm,,
+Controller,RU1,Fit,MCP120-450D,TO-92_MCP120_P1.65_D1.00,MCP120-450DI/TO,D pinout. Align flat to silk. Form pins 1 and 3 outward by 0.38 mm each. Keep pin 2 straight. See RU1_fit.pdf.
+Controller,RC15,Fit,10 uF,C_1206_3216Metric,CC1206KKX7R8BB106,
+Controller,RC16,Fit,10 uF,C_1206_3216Metric,CC1206KKX7R8BB106,
+Controller,RU2,Fit,LDO 3.3 V,SOT-23-5,TPS7A0233DBVR,
+Controller,RU9,Fit,ADS7128,VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm,ADS7128IRTER,Exposed pad 17. ADDR open at POR for 0x10. AIN0..3 become push-pull address outputs only after readback checks.
+Controller,RU10,Fit,ISO1640,SOIC-8_3.9x4.9mm_P1.27mm,ISO1640BDR,I2C. Relay side 1 is at 3.3 V. Nordic side 2 runs at 2.5 V only during configuration.
+Controller,RU11,Fit,ISO7720F,SOIC-8_3.9x4.9mm_P1.27mm,ISO7720FD,F suffix required for default low. Dedicated non-I2C ARM and FIRE.
+Controller,RC17,Fit,1 uF,C_1206_3216Metric,C1206C105K5RACTU,
+Controller,RC18,Fit,1 uF,C_1206_3216Metric,C1206C105K5RACTU,
+Controller,RC19,Fit,1 uF,C_1206_3216Metric,C1206C105K5RACTU,
+Controller,RC20,Fit,1 uF,C_1206_3216Metric,C1206C105K5RACTU,
+Controller,RC21,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,RC22,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,RC23,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,RC24,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,RR16,Fit,4.7 k,R_1206_3216Metric,RC1206FR-074K7L,
+Controller,RR17,Fit,4.7 k,R_1206_3216Metric,RC1206FR-074K7L,
+Controller,RR18,Fit,4.7 k,R_1206_3216Metric,RC1206FR-074K7L,
+Controller,RR19,Fit,4.7 k,R_1206_3216Metric,RC1206FR-074K7L,
+Controller,RR20,Fit,47 k,R_1206_3216Metric,RC1206FR-0747KL,
+Controller,RR21,Fit,47 k,R_1206_3216Metric,RC1206FR-0747KL,
+Controller,RU12,Fit,TPS2553-1,SOT-23-6,TPS2553DBVT-1,Active-high latch-off. 82 k limit. PWR_EN via dry proof A. No automatic retries.
+Controller,RU13,Fit,SN6505B-Q1,SOT-23-6,SN6505BQDBVRQ1,Use the B variant. Internal clock. Disabled by removing primary power.
+Controller,RT1,Fit,WE-PPTI 1 to 2,WE_750313626,750313626,"Check current revision, CT pins 2 and 5. No connection between primary and secondary returns."
+Controller,RU14,Fit,TPS7A24 5 V,SOT-23-5,TPS7A2450DBVR,Isolated 5 V relay supply. Do not backfeed the output.
+Controller,RD3,Fit,SS14,D_SMA,SS14-E3/61T,Full-wave Schottky. Cathode 1 to VRAW.
+Controller,RD4,Fit,SS14,D_SMA,SS14-E3/61T,Full-wave Schottky. Cathode 1 to VRAW.
+Controller,RR22,Fit,1 k,R_1206_3216Metric,RC1206FR-071KL,
+Controller,RR23,Fit,22 k,R_1206_3216Metric,RC1206FR-0722KL,
+Controller,RR24,Fit,82 k,R_1206_3216Metric,RC1206FR-0782KL,
+Controller,RR25,Fit,2.2 k,R_1206_3216Metric,RC1206FR-072K2L,
+Controller,RR26,Fit,2.2 k,R_1206_3216Metric,RC1206FR-072K2L,
+Controller,RR27,Fit,2.2 k,R_1206_3216Metric,RC1206FR-072K2L,
+Controller,RC25,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,RC26,Fit,4.7 uF,C_1206_3216Metric,C1206C475K3RACTU,
+Controller,RC27,Fit,10 uF,C_1206_3216Metric,CC1206KKX7R8BB106,
+Controller,RC28,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,RC29,Fit,4.7 uF,C_1206_3216Metric,C1206C475K3RACTU,
+Controller,RC30,Fit,1 uF,C_1206_3216Metric,C1206C105K5RACTU,
+Controller,RTP5,PCB,LOG_N,Lead_D1.3mm,,
+Controller,RTP6,PCB,PRI,Lead_D1.3mm,,
+Controller,RTP7,PCB,VRAW,Lead_D1.3mm,,
+Controller,RTP8,PCB,V5,Lead_D1.3mm,,
+Controller,RTP9,PCB,GND,Lead_D1.3mm,,
+Controller,RD5,Fit,SS14,D_SMA,SS14-E3/61T,Bypass U14 on rail decay. Verify reverse differential under shutdown and short tests.
+Controller,NU1,Fit,BM15C / nRF54L15,BM15C_LGA45,BM15C,"Use internal LFRC for pilot. Verify RF keepout, programming, LF drift and package revision."
+Controller,NJ1,Fit,RX pair,JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,SM02B-SRSS-TB,One pair only. TP7/4 or TP8/6 on receiver.
+Controller,NJ2,Fit,BAT ONLY,JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,B2B-PH-K-S,Protected 1S 500 mAh battery only. Verify polarity and pack protection. Charge battery off assembly only.
+Controller,NJ3,Fit,HARVEST,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,B3B-XH-A,"A5 J4 only, cavity 2 empty. No battery connection."
+Controller,NJ4,Fit,SYS SELECT,PinHeader_1x03_P2.54mm_Vertical,PEC03SAAN,"Only one shunt. 1-2 battery, 2-3 capacitor logging after removing battery. Change with all power removed."
+Controller,NJ5,Fit,SWD,PinHeader_1x05_P2.54mm_Vertical,PEC05SAAN,
+Controller,NU2,Fit,TPS3839K33,SOT-23,TPS3839K33DBZR,2.93 V nominal. Do not rely on small hysteresis for automatic cold-start.
+Controller,NU3,Fit,TPS7A02 2.5 V,SOT-23-5,TPS7A0225PDBVR,
+Controller,NU4,Fit,TPS22919,SOT-363_SC-70-6,TPS22919DCKR,Output discharge. Keep link GPIO low or high-Z with pulls off before opening.
+Controller,NU5,Fit,TMUX1511,TSSOP-14_4.4x5mm_P0.65mm,TMUX1511PWR,Disconnect divider taps when unpowered. Check input leakage and brownout before attachment.
+Controller,NU6,Fit,LPV821,SOT-23-5,LPV821DBVR,Follower with isolated ADC reservoir. Characterize settling at selected sample rate.
+Controller,NR6,Fit,1 k,R_1206_3216Metric,RC1206FR-071KL,
+Controller,NC6,Fit,1 nF,C_1206_3216Metric,C1206C102J5GACTU,
+Controller,NU7,Fit,LPV821,SOT-23-5,LPV821DBVR,Follower with isolated ADC reservoir. Characterize settling at selected sample rate.
+Controller,NR7,Fit,1 k,R_1206_3216Metric,RC1206FR-071KL,
+Controller,NC7,Fit,1 nF,C_1206_3216Metric,C1206C102J5GACTU,
+Controller,NU8,Fit,LPV821,SOT-23-5,LPV821DBVR,Follower with isolated ADC reservoir. Characterize settling at selected sample rate.
+Controller,NR8,Fit,1 k,R_1206_3216Metric,RC1206FR-071KL,
+Controller,NC8,Fit,1 nF,C_1206_3216Metric,C1206C102J5GACTU,
+Controller,NR10,Fit,330 k,R_1206_3216Metric,RT1206BRD07330KL,
+Controller,NR11,Fit,330 k,R_1206_3216Metric,RT1206BRD07330KL,
+Controller,NR12,Fit,330 k,R_1206_3216Metric,RT1206BRD07330KL,
+Controller,NC10,Fit,10 nF,C_1206_3216Metric,C1206C103J5GACTU,
+Controller,NR13,Fit,330 k,R_1206_3216Metric,RT1206BRD07330KL,
+Controller,NR14,Fit,330 k,R_1206_3216Metric,RT1206BRD07330KL,
+Controller,NR15,Fit,330 k,R_1206_3216Metric,RT1206BRD07330KL,
+Controller,NC11,Fit,10 nF,C_1206_3216Metric,C1206C103J5GACTU,
+Controller,NR1,Fit,10 k,R_1206_3216Metric,RC1206FR-0710KL,
+Controller,NC1,Fit,100 pF,C_1206_3216Metric,C1206C101J5GACTU,
+Controller,NR2,Fit,100 k,R_1206_3216Metric,RC1206FR-07100KL,
+Controller,NR3,Fit,100 k,R_1206_3216Metric,RC1206FR-07100KL,
+Controller,NC20,Fit,1 uF,C_1206_3216Metric,C1206C105K5RACTU,
+Controller,NC21,Fit,4.7 uF,C_1206_3216Metric,C1206C475K3RACTU,
+Controller,NC22,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,NC23,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,NC24,Fit,1 uF,C_1206_3216Metric,C1206C105K5RACTU,
+Controller,NC25,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,NC26,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,NC27,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,NC28,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,NC29,Fit,10 uF,C_1206_3216Metric,CC1206KKX7R8BB106,
+Controller,NC30,Fit,1 uF,C_1206_3216Metric,C1206C105K5RACTU,
+Controller,NC31,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,NC2,Fit,0.47 F   5.4 V,CHT_TW_P11.5,CHT-5R4L474R-TW,Polar 5.4 V storage only. Observe rated voltage and polarity.
+Controller,NTP1,PCB,CAP,Lead_D1.3mm,,
+Controller,NTP2,PCB,SYS,Lead_D1.3mm,,
+Controller,NTP3,PCB,LOG_N,Lead_D1.3mm,,
+Controller,NTP4,PCB,V25,Lead_D1.3mm,,
+Controller,NU9,DNP,DNP ADS1220,TSSOP-16_4.4x5mm_P0.65mm,,"Optional slow precision comparison. Internal 2.048 V reference, gain one, PGA bypass. Leave out by default."
+Controller,NR20,Fit,100 k,R_1206_3216Metric,RC1206FR-07100KL,
+Controller,NR21,Fit,100 k,R_1206_3216Metric,RC1206FR-07100KL,
+Controller,NR22,Fit,100 k,R_1206_3216Metric,RC1206FR-07100KL,
+Controller,NC32,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,NC33,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,NR24,Fit,100 k,R_1206_3216Metric,RC1206FR-07100KL,
+Controller,NR25,Fit,47 k,R_1206_3216Metric,RC1206FR-0747KL,
+Controller,NC34,Fit,100 nF,C_1206_3216Metric,C1206C104K5RACTU,
+Controller,NR30,Fit,1 k,R_1206_3216Metric,RC1206FR-071KL,Limit charge and fault current
+Controller,ND1,Fit,BAV21HWFQ-7,D_SOD-123F,BAV21HWFQ-7,"Band to storage, blocks reverse current into input"
+Controller,NU10,Fit,LM4040 4.096 V,SOT-23,LM4040C41IDBZR,Shunt on input side of blocking diode
+A5 AUX,L1,PCB,Printed 4 turns,PCB_L4_OD84_P2.5_W1.5,,4 turns
+A5 AUX,J2,PCB,Outer,Lead_D1.3mm,,Outer winding pad
+A5 AUX,J3,PCB,Inner,Lead_D1.3mm,,Inner winding pad
+A5 AUX,C1,Fit,100 pF,C_1206_3216Metric,VJ1206A101JXGCW1HV,100 pF trial
+A5 AUX,C2,DNP,DNP Select,C_1206_3216Metric,,Select
+A5 AUX,C3,DNP,DNP Select,C_1206_3216Metric,,Select
+A5 AUX,R1,Fit,1 k,R_1206_3216Metric,SG73P2BTTD1001F,1 k
+A5 AUX,C4,Fit,1 nF,C_1206_3216Metric,CC1206JRNPOYBN102,1 nF
+A5 AUX,D1,Fit,BAV21HWFQ-7,D_SOD-123F,BAV21HWFQ-7,Band to PUMP
+A5 AUX,D2,Fit,BAV21HWFQ-7,D_SOD-123F,BAV21HWFQ-7,Band to AUX_DC
+A5 AUX,J1,Fit,XH 2.50,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,B2B-XH-A,Two pin XH
+A5 AUX,C5,DNP,10 nF,C_1206_3216Metric,,10 nF
+A5 AUX,R2,DNP,100 k,R_1206_3216Metric,,100 k
+A5 AUX,J4,DNP,XH 3,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,,XH 3
+A5 AUX,U1,DNP,LM4040 4.096 V,SOT-23,,LM4040 4.096 V
+A5 AUX,R3,DNP,1 k,R_1206_3216Metric,,1 k
+A5 Load,L1,PCB,Printed 4 turns,PCB_L4_OD84_P2.5_W1.5,,4 turns
+A5 Load,J2,PCB,Outer,Lead_D1.3mm,,Outer winding pad
+A5 Load,J3,PCB,Inner,Lead_D1.3mm,,Inner winding pad
+A5 Load,C1,Fit,100 pF,C_1206_3216Metric,VJ1206A101JXGCW1HV,100 pF trial
+A5 Load,C2,DNP,DNP Select,C_1206_3216Metric,,Select
+A5 Load,C3,DNP,DNP Select,C_1206_3216Metric,,Select
+A5 Load,R1,Fit,1 k,R_1206_3216Metric,SG73P2BTTD1001F,1 k
+A5 Load,C4,Fit,1 nF,C_1206_3216Metric,CC1206JRNPOYBN102,1 nF
+A5 Load,D1,Fit,BAV21HWFQ-7,D_SOD-123F,BAV21HWFQ-7,Band to PUMP
+A5 Load,D2,Fit,BAV21HWFQ-7,D_SOD-123F,BAV21HWFQ-7,Band to AUX_DC
+A5 Load,J1,DNP,XH 2.50,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,Two pin XH
+A5 Load,C5,Fit,10 nF,C_1206_3216Metric,C1206C103JAGACTU,10 nF
+A5 Load,R2,Fit,100 k,R_1206_3216Metric,RT1206BRD07100KL,100 k
+A5 Load,J4,DNP,XH 3,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,,XH 3
+A5 Load,U1,DNP,LM4040 4.096 V,SOT-23,,LM4040 4.096 V
+A5 Load,R3,DNP,1 k,R_1206_3216Metric,,1 k
+A5 Charge,L1,PCB,Printed 4 turns,PCB_L4_OD84_P2.5_W1.5,,4 turns
+A5 Charge,J2,PCB,Outer,Lead_D1.3mm,,Outer winding pad
+A5 Charge,J3,PCB,Inner,Lead_D1.3mm,,Inner winding pad
+A5 Charge,C1,Fit,100 pF,C_1206_3216Metric,VJ1206A101JXGCW1HV,100 pF trial
+A5 Charge,C2,DNP,DNP Select,C_1206_3216Metric,,Select
+A5 Charge,C3,DNP,DNP Select,C_1206_3216Metric,,Select
+A5 Charge,R1,Fit,1 k,R_1206_3216Metric,SG73P2BTTD1001F,1 k
+A5 Charge,C4,Fit,1 nF,C_1206_3216Metric,CC1206JRNPOYBN102,1 nF
+A5 Charge,D1,Fit,BAV21HWFQ-7,D_SOD-123F,BAV21HWFQ-7,Band to PUMP
+A5 Charge,D2,Fit,BAV21HWFQ-7,D_SOD-123F,BAV21HWFQ-7,Band to AUX_DC
+A5 Charge,J1,DNP,XH 2.50,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,Two pin XH
+A5 Charge,C5,Fit,10 nF,C_1206_3216Metric,C1206C103JAGACTU,10 nF
+A5 Charge,R2,DNP,100 k,R_1206_3216Metric,,100 k
+A5 Charge,J4,Fit,XH 3,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,B3B-XH-A,XH 3
+A5 Charge,U1,Fit,LM4040 4.096 V,SOT-23,LM4040C41IDBZR,LM4040 4.096 V
+A5 Charge,R3,Fit,1 k,R_1206_3216Metric,RC1206FR-071KL,1 k

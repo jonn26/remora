@@ -1,0 +1,76 @@
+Research R1 fixed -- synthetic Norton excitation. No TX wattage implied.
+Iin 0 HOT sin(0 0.1m 6.78meg)
+Lcoil HOT rw 2.860154375u
+Rwire rw 0 .40614
+Cinstalled HOT 0 9p
+Riso MINUS 0 1g
+.model sic D(is=2e-16 n=1.35 rs=.12 cjo=379.47024p vj=2 fc=.45 m=.628092 bv=1200 ibv=100u)
+.model det D(is=2n n=1.8 rs=1 cjo=2p vj=.75 m=.33 tt=10n bv=200 ibv=100u)
+.model br D(is=1e-15 n=1.10 rs=.22 cjo=185p vj=1.4 m=.5 bv=650 ibv=20u)
+.model avalanche D(is=1n n=1.6 bv=14 ibv=5m rs=.20 cjo=3n m=.35 vj=1)
+.model led D(is=1e-18 n=2 rs=8 cjo=20p)
+C41 HOT AH4 100p
+C42 AH4 AL4 100p
+C43 AL4 0 100p
+C21 HOT AH2 120p
+C22 AH2 AL2 120p
+C23 AL2 DIV 120p
+C31 HOT AH3 120p
+C32 AH3 AL3 120p
+C33 AL3 DIV 120p
+C24 DIV 0 180p
+C34 DIV 0 180p
+R22 DIV 0 100k
+R40 HOT L1 1k
+R41 L1 L2 1k
+R42 L2 LOAD 1k
+Llead DIV d_rf 12n
+R20 d_rf AC 2.2
+D21 0 PLUS br
+D22 AC PLUS br
+D23 MINUS 0 br
+D24 MINUS AC br
+Lcap PLUS c_rf 5n
+Rcap c_rf c_int .08
+C20 c_int MINUS 100n
+R21 PLUS MINUS 100k
+Vsense PLUS dz 0
+Dabs MINUS dz avalanche
+R30 LAMP RED 4.7k
+D30 RED MINUS led
+C51 HOT AH5 100p
+C52 AH5 AL5 100p
+C53 AL5 0 100p
+C61 HOT AH6 100p
+C62 AH6 AL6 100p
+C63 AL6 0 100p
+C71 HOT AH7 39p
+C72 AH7 AL7 39p
+C73 AL7 0 39p
+RfloatAH2 AH2 0 1e12
+RfloatAH3 AH3 0 1e12
+RfloatAH4 AH4 0 1e12
+RfloatAH5 AH5 0 1e12
+RfloatAH6 AH6 0 1e12
+RfloatAH7 AH7 0 1e12
+RfloatAL2 AL2 0 1e12
+RfloatAL3 AL3 0 1e12
+RfloatAL4 AL4 0 1e12
+RfloatAL5 AL5 0 1e12
+RfloatAL6 AL6 0 1e12
+RfloatAL7 AL7 0 1e12
+Rload LOAD 0 1e11
+Rlamp PLUS LAMP 1e11
+Ebridge vbuf 0 PLUS MINUS 1
+Eled vled 0 LAMP RED 1
+Bpower pow 0 V=v(dz,MINUS)*i(Vsense)
+.options reltol=5e-5 abstol=10p method=gear maxord=2 plotwinsize=0
+.save v(div) v(hot) v(pow) v(vbuf) v(vled)
+.tran 2n 90u 0 2n
+.meas tran tank_hi max v(hot) from=82u to=90u
+.meas tran tank_lo min v(hot) from=82u to=90u
+.meas tran bridge avg v(vbuf) from=82u to=90u
+.meas tran led_drop avg v(vled) from=82u to=90u
+.meas tran div_pp pp v(div) from=82u to=90u
+.meas tran tvs_w avg v(pow) from=82u to=90u
+.end

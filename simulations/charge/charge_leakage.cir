@@ -1,0 +1,21 @@
+Remora A5 to N2, illustrative available current and compliance at the rectifier
+Irect 0 aux 1m
+Bcompliance aux 0 I=max(0,(V(aux)-10)/10)
+C5 aux 0 10n
+BA5 aux 0 I=max(0,(V(aux)-4.096)/2)
+R3 aux cable 1k
+R30 cable limited 1k
+BNU10 limited 0 I=max(0,(V(limited)-4.096)/2)
+Dblock limited cap hypothetical
+.model hypothetical D(Is=1n N=1.7 Rs=3)
+Cstore cap 0 0.47 IC=0
+Rmeter cap 0 990k
+Rloss cap 0 72000.00000000001
+.tran 3 7200 0 4 uic
+.meas tran cap10 find v(cap) at=600
+.meas tran cap30 find v(cap) at=1800
+.meas tran cap60 find v(cap) at=3600
+.meas tran cap120 find v(cap) at=7200
+.meas tran peak max v(limited)
+.meas tran imax max par('(v(aux)-v(cable))/1000')
+.end

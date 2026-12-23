@@ -1,0 +1,35 @@
+P1 plotted winding and feed copper, connected bodies before pads. Expected upper 1 and lower 2.
+P1 upper connected bodies 1 all nine barrels overlap
+P1 lower connected bodies 2 all nine barrels overlap
+A5_carrier True 1
+Component body gap (0.625, 'NJ2', 'NC34')
+Top_saddle True 1
+Battery_lid True 1
+Battery_tray True 1
+Spacer_22p4 True 1
+Spacer_29 True 1
+Battery wire 92.5711441415375
+Battery wire 92.5711441415375
+Saddle to RX 1.35 Support.saddle_0 / Research.parts_34
+Saddle to upper components 1.4 Support.saddle_0 / Cell.bolts_3
+RX to upper board and tray 5.95 Research.parts_1 / Cell.bolts_1
+Bolts and posts to upper components 2.7 rx.posts_10 / Deck.NJ3_0
+Battery tray to components 0.975 Cell.tray_0 / Deck.pads_345
+Pack to lid 3.63 Cell.pack_1 / Cell.lid_0
+Leads to surroundings 1.045 Cell.lead_1 / Deck.cap_0
+Cell to antenna 32.575 Cell.pack_0 / Deck.antenna_0
+Printed board vs all pivot shafts and washers 3.311 moving.board_0 / moving.axes_4
+Printed copper vs carrier 1.202 moving.pads_18 / moving.carrier_0
+Optional load to supports and other components 5.1 moving.load_2 / moving.components_0
+JST pins vs carrier 7.842 moving.tails_1 / moving.carrier_0
+Mounts vs pickup copper and component bodies 1.752 moving.mounts_1 / moving.pads_2
+Swing 20 contacts [] []
+Swing 55 contacts [] []
+Swing 37.3 contacts [] []
+Moving carrier vs bracket, excluding pivot assemblies ((0.5, 'moving.carrier_0 / Support.saddle_0'), 20)
+Harness ((4.216, 'lead / Top.board_0'), 46)
+Moving hardware to electronics ((4.566, 'moving.board_0 / Cell.tray_0'), 20)
+Pivot shafts vs bracket excluding seated washers ((0.277, 'shaft0 / Support.saddle_0'), 20)
+PCB vs electronics ((4.566, 'moving.board_0 / Cell.tray_0'), 20) flex lead vs PCB ((16.856, 'lead / moving.traces_2'), 20)
+Charge lead gaps (5.064, 'Harvest_wire / Cell.lid_0') (16.841, 'Harvest_wire / moving.board_0')
+37 positions. No allowance for torque, lead dressing or tolerances.

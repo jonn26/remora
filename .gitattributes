@@ -1,0 +1,11 @@
+*.csv -text whitespace=cr-at-eol
+*.stl binary
+*.png binary
+*.pdf binary
+mechanical/Explore.html binary
+*.kicad_pcb -text
+*.kicad_sch -text
+*.kicad_pro -text
+*.kicad_mod -text
+*.kicad_sym -text
+*.wrl -text

@@ -1,0 +1,1 @@
+(fp_lib_table(lib(name "Remora")(type "KiCad")(uri "${KIPRJMOD}/Remora.pretty")(options "")(descr "Remora N1 footprints")))

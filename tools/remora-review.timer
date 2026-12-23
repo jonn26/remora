@@ -1,0 +1,10 @@
+[Unit]
+Description=Check for new local Remora runs and edited notebook sources
+
+[Timer]
+OnStartupSec=2min
+OnUnitInactiveSec=5min
+AccuracySec=15s
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,17 @@
+Imagine adjusting a receiver until a small lamp just lights. Now move the transmitter a few centimetres. The lamp goes dim. Did less energy reach the receiver, or did the change in coupling shift the resonance? One observation leaves both explanations open.
+
+That's the appeal of Remora. The copper coil stays put while the circuit connected to it changes. Each configuration gives us a different way to account for what the lamp did.
+
+## Let the field set the bias
+
+A reverse-biased silicon carbide diode has junction capacitance. Change the bias and that capacitance changes too. Remora's passive circuit rectifies a sample of the field and uses the resulting voltage to adjust a pair of these junctions. The tuning can then respond without a processor commanding each change.
+
+A moving resonance would be easy to celebrate. It could also move the wrong way, take too long to settle or cost more signal than it recovers. A bright peak at one position tells us very little about those tradeoffs.
+
+## Give the fixed receiver a fair shot
+
+First choose the range of coupling we care about and optimise the fixed setting over that range. Keep the load, geometry and measurement path the same. Compare the weakest useful signal, starting from a discharged bias state each time. Sweep in both directions to catch any memory of the previous step.
+
+The most interesting control may be the one called **Frozen**. Hold the bias externally at the starting value and repeat the comparison. If the advantage survives, there is more to explain than the slow feedback loop.
+
+[See the five modes](theory.html) · [Explore the hardware](hardware.html)

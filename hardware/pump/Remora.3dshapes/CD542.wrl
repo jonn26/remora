@@ -1,0 +1,10 @@
+#VRML V2.0 utf8
+# I1 visual fit estimate in 0.1 inch units
+Transform { translation 0.000000 0.000000 0.586614 children [ Shape { appearance Appearance { material Material { diffuseColor .94 .92 .85 } } geometry Box { size 2.200787 3.098425 1.062992 } } ] }
+Transform { translation -1.169291 -1.000000 0.078740 children [ Shape { appearance Appearance { material Material { diffuseColor .72 .73 .74 } } geometry Box { size 0.381890 0.551181 0.118110 } } ] }
+Transform { translation -1.169291 0.000000 0.078740 children [ Shape { appearance Appearance { material Material { diffuseColor .72 .73 .74 } } geometry Box { size 0.381890 0.551181 0.118110 } } ] }
+Transform { translation -1.169291 1.000000 0.078740 children [ Shape { appearance Appearance { material Material { diffuseColor .72 .73 .74 } } geometry Box { size 0.381890 0.551181 0.118110 } } ] }
+Transform { translation 1.169291 -1.000000 0.078740 children [ Shape { appearance Appearance { material Material { diffuseColor .72 .73 .74 } } geometry Box { size 0.381890 0.551181 0.118110 } } ] }
+Transform { translation 1.169291 0.000000 0.078740 children [ Shape { appearance Appearance { material Material { diffuseColor .72 .73 .74 } } geometry Box { size 0.381890 0.551181 0.118110 } } ] }
+Transform { translation 1.169291 1.000000 0.078740 children [ Shape { appearance Appearance { material Material { diffuseColor .72 .73 .74 } } geometry Box { size 0.381890 0.551181 0.118110 } } ] }
+Transform { translation -0.767717 -1.118110 1.125984 children [ Shape { appearance Appearance { material Material { diffuseColor .09 .105 .125 } } geometry Box { size 0.295276 0.295276 0.015748 } } ] }

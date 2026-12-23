@@ -1,0 +1,33 @@
+Item,Quantity,Units,Use
+Soft copper tube quarter inch OD,2.5,m,Five turns per coil. Start with 2.2 m and trim on the frame
+Copper strip 8x0.3 mm,0.35,m,One pair per frame
+Link magnet wire 2 mm overall,0.6,m,W1 only. Cut 550 mm. No winding wire for P1.
+Lacing insulation and strain relief,1,lot,"P1 coax strain relief, W1 wire lacing if fitted"
+Nonconductive filament,1,kg,Estimate only. Weigh slice before printing
+Nylon M3x10 mm spacer,4,pcs,4 per main board
+M5x85 nylon stud,2,pcs,Guide rods for one installed Link. Fit P1 directly to rods.
+M5 nylon nut,10,pcs,"4 fixing guide rods to pedestal, 4 for adjustable P1 or W1, 2 for base"
+M5x18 nylon bolt,2,pcs,Mount bed
+M3x10 nylon screw and nut,2,set,W1 only. Mount W1 on carriage.
+M3x6 brass machine screw plus washer and nut,2,set,TP11 and TP13. Verify nut engagement. Consider M3x8 only if needed and check protrusion. See review/RF.md.
+M4x20 nylon pivot sets,3,set,1 mm outer washers and 0.5 mm shims
+M2.5x14 nylon mounting sets,2,set,AUX board
+Flexible 50 ohm SMA male cable,1,pcs,Inspect bend radius and strain relief
+Isolated signal wiring,3,pairs,Bias and modulation cable only. Drivers separate
+Insulated 28 AWG flexible wire,1.3,m,Two tap pigtails. Trim to suit and insulate splices
+Insulated wire and heat shrink,1,lot,Offline jig and cable strain relief
+Independent fail-safe inhibit with two insulated dry proof poles,1,fixture,Required for controlled switching with RF equipment. Offline jig button alone cannot establish discharge or inhibit RF
+Floating current limited bench source,1,instrument,NJ3 test only. Up to 4.1 V and 2 mA initially.
+SWD probe and 2.54 mm five-wire harness,1,set,2.5 V VTref sense and nRF54L15 support. Board disconnected from receiver and converter
+USB-C supply cable,1,piece,For off-board battery charger only
+Lead-free fine-pitch paste and reflow consumables,1,lot,"Match stencil printing method, storage instructions and reflow process"
+M3 x 50 nylon screws with nuts,4,sets,"Four shared posts including saddle, check thread engagement"
+M3 insulating sleeves 29 mm,2,prints,Left posts
+M3 insulating sleeves 22.4 mm,2,prints,Right posts below saddle
+J6 guard,1,print,Insulating 6.6 mm collar
+Upper saddle and A5 carrier,1,pair,One disk at a time
+M2.5 x 6 nylon screws,4,pieces,"Through deck to tapped tray bosses, verify depth on empty tray"
+Battery tray and lid,1,pair,"Insulating seam tape and removable pack restraint, verify clearance"
+Insulating tape and strain relief,1,lot,"Retain lid at perimeter, do not compress pouch"
+Electrical-grade polyimide tape or insulating film,1,lot,Protect back copper and tail at TP13 while preserving direct pad contact. Check stock before buying.
+Individual TO-220 tab insulation,1,lot,Prevent live tabs from touching. Check fit at D1-D4 and D21-D24. Verify independent isolation and thermal clearance.

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="760" viewBox="0 0 1230 760">
+<rect width="1230" height="760" fill="#ffffff"/>
+<defs><clipPath id="detail"><rect x="38" y="116" width="602" height="541" rx="12"/></clipPath></defs>
+<g font-family="DejaVu Sans, sans-serif" fill="#142840">
+<text x="40" y="53" font-weight="bold" font-size="32">N1-B receiver   /   TP13 return strap</text>
+<text x="40" y="88" fill="#42556b" font-size="19">Underside view, flipped left to right. J6 is toward the top. TP11 is toward the bottom.</text>
+<g clip-path="url(#detail)"><rect x="38" y="116" width="602" height="541" fill="#eef3f7"/>
+<circle cx="339" cy="366" r="123.25" fill="#e6c583" stroke="#ae7928" stroke-width="2.5"/>
+<rect x="223" y="250" width="232" height="319" fill="#f4a734" opacity="0.19"/>
+<rect x="223" y="250" width="232" height="319" fill="none" stroke="#8e5016" stroke-width="3" stroke-dasharray="7 5"/>
+<circle cx="339" cy="366" r="49.3" fill="white" stroke="#82531b" stroke-width="2"/>
+<text x="339" y="371" text-anchor="middle" font-size="19" font-weight="bold">M3</text>
+<text x="339" y="298" text-anchor="middle" font-size="17" font-weight="bold">TP13</text>
+<text x="339" y="447" text-anchor="middle" font-size="17" font-weight="bold">COLD</text>
+<line x1="578.25" y1="569.0" x2="255.625" y2="569.0" stroke="#036da2" stroke-linecap="round" stroke-width="13.92"/>
+<line x1="371.625" y1="163.0" x2="694.25" y2="163.0" stroke="#a3aec0" stroke-linecap="round" stroke-width="13.92"/>
+<line x1="335.375" y1="199.25" x2="349.875" y2="213.75" stroke="#11816a" stroke-linecap="round" stroke-width="13.92"/>
+<line x1="349.875" y1="213.75" x2="440.5" y2="213.75" stroke="#11816a" stroke-linecap="round" stroke-width="13.92"/>
+<line x1="484.0" y1="511.0" x2="476.75" y2="518.25" stroke="#613abb" stroke-linecap="round" stroke-width="13.92"/>
+<line x1="476.75" y1="518.25" x2="346.25" y2="518.25" stroke="#613abb" stroke-linecap="round" stroke-width="13.92"/>
+<line x1="411.5" y1="90.5" x2="-545.5" y2="1047.5" stroke="#bd302f" stroke-linecap="round" stroke-width="6.96"/>
+<line x1="317.25" y1="90.5" x2="-541.875" y2="949.625" stroke="#a3aec0" stroke-linecap="round" stroke-width="6.96"/>
+<line x1="357.125" y1="90.5" x2="-255.5" y2="703.125" stroke="#a3aec0" stroke-linecap="round" stroke-width="6.96"/>
+<circle cx="255.625" cy="569.0" r="9.860000000000001" fill="#036da2"/><circle cx="255.625" cy="569.0" r="4.35" fill="white"/>
+<circle cx="371.625" cy="163.0" r="9.860000000000001" fill="#a3aec0"/><circle cx="371.625" cy="163.0" r="4.35" fill="white"/>
+<circle cx="440.5" cy="213.75" r="9.860000000000001" fill="#11816a"/><circle cx="440.5" cy="213.75" r="4.35" fill="white"/>
+<circle cx="335.375" cy="199.25" r="9.860000000000001" fill="#11816a"/><circle cx="335.375" cy="199.25" r="4.35" fill="white"/>
+<circle cx="346.25" cy="518.25" r="9.860000000000001" fill="#613abb"/><circle cx="346.25" cy="518.25" r="4.35" fill="white"/>
+<circle cx="484.0" cy="511.0" r="9.860000000000001" fill="#613abb"/><circle cx="484.0" cy="511.0" r="4.35" fill="white"/>
+</g>
+<text x="68" y="144" font-size="17" font-weight="bold" fill="#4b637a">B.Cu</text>
+<text x="484" y="200" fill="#11816a" font-size="17" font-weight="bold">H_SENSE</text>
+<text x="108" y="426" fill="#bd302f" font-size="18" font-weight="bold">RST5</text>
+<text x="490" y="503" fill="#613abb" font-size="18" font-weight="bold">LIMIT</text>
+<text x="490" y="600" fill="#036da2" font-size="18" font-weight="bold">DETIN</text>
+<path d="M40 686h40" stroke="#8e5016" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="94" y="692" font-size="18">Original 8 mm strap footprint before trimming</text>
+<text x="40" y="729" font-size="15" fill="#42556b">Selected copper only. Vias and tracks are shown through the mask. Illustration for fit checks only.</text>
+<g transform="translate(680,145)" font-size="19">
+<text y="0" font-size="24" font-weight="bold">Protect the traces</text>
+<text y="39">The nearest trace is just 0.58 mm from</text>
+<text y="66">the edge of the exposed 8.5 mm pad.</text>
+<text y="93">The square corners and flat tail can rub</text>
+<text y="120">through the mask if left bare.</text>
+<text y="174" font-size="22" font-weight="bold">Before tightening</text>
+<text y="210">Round and deburr the end of the strap.</text>
+<text y="237">Center its 3.4 mm hole. Keep the clamped</text>
+<text y="264">contact inside the exposed pad. Insulate</text>
+<text y="291">the strap facing the PCB and the adjacent</text>
+<text y="318">board area. Leave the contact face bare.</text>
+<text y="373" font-size="22" font-weight="bold">After tightening</text>
+<text y="409">On the disconnected, discharged board,</text>
+<text y="436">check for new shorts to J6 pins 11 and 12.</text>
+<text y="463">Compare TP7 to TP13 before and after.</text>
+<text y="490">R90 gives an intentional 100 kΩ path.</text>
+</g></g></svg>

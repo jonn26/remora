@@ -1,0 +1,49 @@
+name: Remora site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: remora-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: vars.REMORA_PUBLISH == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Set up Quarto
+        run: |
+          curl --fail --location --retry 3 -o "$RUNNER_TEMP/quarto.tar.gz" https://github.com/quarto-dev/quarto-cli/releases/download/v1.11.10/quarto-1.11.10-linux-amd64.tar.gz
+          cd "$RUNNER_TEMP"
+          echo "23e95cb200c729f2b3b73269da21cc6e01e8c267c072bb5a19c1977b87bf591c  quarto.tar.gz" | sha256sum --check
+          mkdir -p quarto
+          tar -xzf quarto.tar.gz -C quarto --strip-components=1
+          echo "$RUNNER_TEMP/quarto/bin" >> "$GITHUB_PATH"
+      - name: Verify sources and build the public site
+        env:
+          BASE: ${{ steps.pages.outputs.base_url }}
+        run: |
+          python3 -B -m unittest discover -s tests
+          python3 -B tools/remora.py public --base-url "$BASE"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: public-site
+  deploy:
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

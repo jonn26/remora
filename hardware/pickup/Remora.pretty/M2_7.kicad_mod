@@ -1,0 +1,13 @@
+(footprint "M2_7" (version 20221018) (generator pcbnew)
+  (layer "F.Cu")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**" (at 0 0) (layer "F.SilkS") hide
+      (effects (font (size 1.27 1.27) (thickness 0.15)))
+    (tstamp d45517b1-0a92-4c74-bc14-5bdb03dea85a)
+  )
+  (fp_text value "2.7 mm NPTH" (at 0 0) (layer "F.SilkS") hide
+      (effects (font (size 1.27 1.27) (thickness 0.15)))
+    (tstamp 2987516e-c52f-4ddf-a95c-250fadf72208)
+  )
+  (pad "" np_thru_hole circle (at 0 0) (size 2.7 2.7) (drill 2.7) (layers "F&B.Cu" "*.Mask") (tstamp bd39861b-944a-4e68-9e0b-2c4b331d6104))
+)

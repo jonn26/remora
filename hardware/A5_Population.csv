@@ -1,0 +1,17 @@
+Ref,Value,AUX,Harvest test,Charge,Bare survey,MPN or PCB feature
+L1,4 turns,PCB,PCB,PCB,PCB,Etched on front copper
+J2,Outer winding pad,PCB,PCB,PCB,PCB,RF test only
+J3,Inner winding pad,PCB,PCB,PCB,PCB,RF test only
+C1,100 pF trial,Fit,Fit,Fit,DNP,VJ1206A101JXGCW1HV
+C2,Select,DNP,DNP,DNP,DNP,Do not tune before measurement
+C3,Select,DNP,DNP,DNP,DNP,Do not tune before measurement
+R1,1 k,Fit,Fit,Fit,DNP,SG73P2BTTD1001F
+C4,1 nF,Fit,Fit,Fit,DNP,CC1206JRNPOYBN102
+D1,Band to PUMP,Fit,Fit,Fit,DNP,BAV21HWFQ-7
+D2,Band to AUX_DC,Fit,Fit,Fit,DNP,BAV21HWFQ-7
+J1,Two pin XH,Fit,DNP,DNP,DNP,B2B-XH-A(LF)(SN)
+C5,10 nF,DNP,Fit,Fit,DNP,C1206C103JAGACTU
+R2,100 k,DNP,Fit,DNP,DNP,RT1206BRD07100KL
+J4,XH 3,DNP,DNP,Fit,DNP,B3B-XH-A
+U1,LM4040 4.096 V,DNP,DNP,Fit,DNP,LM4040C41IDBZR
+R3,1 k,DNP,DNP,Fit,DNP,RC1206FR-071KL

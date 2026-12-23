@@ -1,0 +1,29 @@
+> **Design review only.** The pilot has no demonstrated RF power rating, protective isolation or unattended operating mode. The controller tests use mock hardware. Keep excitation, amplifier, pump, bias and battery disconnected during fit checks. Independent inhibition and verified discharge are prerequisites for any relay or wiring change.
+
+## 01 · Check the revision
+
+Use the N1-B receiver and N2 controller with the RU1 change. Print the board templates at actual size. Check the supervisor against the [lead-forming drawing](files/RU1_fit.pdf) before soldering. The [assembly map](files/N2_assembly_map.pdf) is enlarged.
+
+## 02 · Dry-fit the frame
+
+The design targets five turns of 6.35 mm OD copper tube on a 122.5 mm centreline diameter with 15 mm pitch. Check springback on the actual tube. The [tube pattern](files/Tube_pattern.pdf) and [mechanical parts list](files/Hardware.csv) describe the intended geometry.
+
+Start with the nut pocket, tube seat, ring socket and trial screw-boss samples. The trial tray and original tray are alternatives. Check screw depth on the empty tray. The [mechanical archive](files/mechanical.zip) includes both variants, the J6 guard, combs, spacers and the W1 carriage.
+
+## 03 · Inspect the return strap
+
+Thread the return through P1 before closing the top. Check the strap against the [TP13 underside drawing](files/TP13_detail.svg). Nearby traces run under the projected strap. Insulate the tail while preserving the intended pad contact. Check isolation of the exposed diode tabs separately.
+
+## 04 · Identify each disk
+
+P1 PROBE uses three 33 pF capacitors. P1 MATCH uses three 330 pF parts. Both use the same two-layer board with 2 oz finished copper on each side. The SMA faces down. W1 is the separate wire reference. The model starts at a 37.5 mm Link height.
+
+A5 AUX, Load and Charge share an upper disk layout. Fit only one configuration at a time. Only Charge connects to the storage path. The pack charges separately, off the assembly.
+
+[Link populations](files/Links.csv) · [Pickup populations](files/A5_Population.csv)
+
+## 05 · Check the stack
+
+Verify header orientation and the 29 mm board spacing without power. The two controller domains must remain separate. Inspect the battery connector polarity, guard clearance and lead routing. These drawings cover nominal geometry. Cable slack, solder tails and printed tolerances still need physical verification.
+
+[Open the 3D assembly](files/Explore.html) · [Review the outstanding tests](roadmap.html)

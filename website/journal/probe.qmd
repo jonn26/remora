@@ -1,0 +1,17 @@
+There are two ways to disconnect a pickup loop. Unplug its cable, or take the loop out of the coil altogether. Those sound like nearly the same experiment. They leave very different amounts of copper in the field.
+
+We tried both in a circuit model of Remora, then added a third case. We connected the printed P1 loop to a 50 Ω port through its probe capacitors.
+
+## Listen to the ring
+
+The model gives the resonator a brief nudge. After that nudge ends, a pump continues to vary the junction capacitance. We watch the amplitude over two short windows, fifty microseconds apart. In each case the pump frequency follows twice that configuration's own small-signal peak.
+
+With the ideal pump path at the 20.5 V model point, the amplitude grew with the loop removed. It also grew with the loop left open. With the terminated probe it shrank. The same comparison took the modelled loaded Q from about 253 with no loop to 165 with a termination.
+
+## What a quiet trace could mean
+
+A terminated port gives the resonator somewhere to send energy. A measurement could therefore make a growing signal disappear. But the pump path matters too. Substituting the I1 adapter model also produced decay, even with the loop removed. And at a different bias the ideal case could grow despite the termination.
+
+The first useful bench result here would be much simpler than demonstrating parametric growth. We'd like to know how much the probe alone changes the resonance and loaded Q. That would tell us which model assumptions deserve another look.
+
+[Inspect all six simulated cases and the data](REM-SIM-001.html)

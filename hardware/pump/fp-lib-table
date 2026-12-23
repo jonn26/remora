@@ -1,0 +1,1 @@
+(fp_lib_table(lib(name "I1")(type "KiCad")(uri "${KIPRJMOD}/I1.pretty")(options "")(descr "Remora pump adapter")))

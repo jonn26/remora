@@ -1,0 +1,21 @@
+Original contributions are credited to **Remora contributors**. You can build, adapt and sell hardware made from these designs. Each category has its own terms.
+
+## Hardware and mechanical design
+
+[CERN Open Hardware Licence v2 — Permissive](files/CERN-OHL-P-2.0.txt) covers the original boards, circuit designs, mechanical drawings and printable models. Retain applicable notices. If you distribute changed source, include a dated description of the changes. Product recipients need access to applicable notices.
+
+## Code and simulations
+
+The [MIT license](files/MIT.txt) covers the original firmware, scripts, netlists and website code. Keep the copyright and permission notice with copies or substantial portions.
+
+## Writing and data
+
+The journal, drawings used as illustrations, original renders, articles and plots use [CC BY 4.0](files/CC-BY-4.0.txt). Credit Remora contributors, link the license and source and identify your changes. Original numerical research datasets are dedicated under [CC0 1.0](files/CC0-1.0.txt).
+
+## Third-party notices
+
+[KiCad library notices](files/KiCad-footprints-copyright.txt) remain with the distributed libraries. The interactive model includes [Three.js](files/Three-license.txt). Consult the [full licensing map](files/LICENSE.txt) for scope.
+
+## Editorial process
+
+The design record includes AI-assisted engineering, analysis and writing. Each experiment identifies the evidence behind it. Replaying a simulation checks a calculation. Confirmation on physical hardware is a separate milestone.

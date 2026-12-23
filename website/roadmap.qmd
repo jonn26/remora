@@ -1,0 +1,19 @@
+## Design files available
+
+The N1-B receiver, revised N2 controller, A5 pickup, printed P1 link and W1 reference have editable layouts. The I1 pump adapter is a separate design. The relay sequence and storage calculations have software tests. Hardware-specific radio firmware and automatic rig control are still open.
+
+## Next · Establish the baseline
+
+1. Check the printed samples, lead spacing, harness and return strap on physical parts.
+2. Characterise the bare coil, then repeat with the receiver and controller fitted.
+3. Compare resonant frequency and loaded Q with the Link absent, open and terminated. Record instrument calibration and uncertainty.
+
+## Then · Test self-tuning
+
+Compare fixed and passive reception with matched initial tuning. Add Frozen and Assisted to separate feedback from startup effects. Track failed starts and both sweep directions. Compare the capacitor voltage against a dark run.
+
+## Later · Revisit the pump model
+
+Use measured losses to update the model. Independent protection, isolation and thermal qualification remain open. The adapter and simulation results carry no permission for amplified operation.
+
+[Follow the notebook](notebook.html) · [See all studies](experiments.html)
